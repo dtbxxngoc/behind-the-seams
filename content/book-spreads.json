@@ -1,0 +1,314 @@
+{
+ "cover": {
+  "pages": "Covers",
+  "state": "closed"
+ },
+ "p001": {
+  "pages": "Page 1",
+  "state": "closed"
+ },
+ "p002-003": {
+  "pages": "Pages 2–3",
+  "state": "closed"
+ },
+ "p004-005": {
+  "pages": "Pages 4–5",
+  "state": "closed"
+ },
+ "p006-007": {
+  "pages": "Pages 6–7",
+  "state": "closed"
+ },
+ "p008-009": {
+  "pages": "Pages 8–9",
+  "state": "closed"
+ },
+ "p010-011": {
+  "pages": "Pages 10–11",
+  "state": "closed"
+ },
+ "p012-013": {
+  "pages": "Pages 12–13",
+  "state": "closed"
+ },
+ "p014-015": {
+  "pages": "Pages 14–15",
+  "state": "closed"
+ },
+ "p016-017": {
+  "pages": "Pages 16–17",
+  "state": "closed"
+ },
+ "p018-019": {
+  "pages": "Pages 18–19",
+  "state": "closed"
+ },
+ "p020-021": {
+  "pages": "Pages 20–21",
+  "state": "closed"
+ },
+ "p022-023": {
+  "pages": "Pages 22–23",
+  "state": "closed"
+ },
+ "p024-025": {
+  "pages": "Pages 24–25",
+  "state": "closed"
+ },
+ "p026-027": {
+  "pages": "Pages 26–27",
+  "state": "closed"
+ },
+ "p028-029": {
+  "pages": "Pages 28–29",
+  "state": "closed"
+ },
+ "p030-031": {
+  "pages": "Pages 30–31",
+  "state": "closed"
+ },
+ "p032-033": {
+  "pages": "Pages 32–33",
+  "state": "closed"
+ },
+ "p034-035": {
+  "pages": "Pages 34–35",
+  "state": "closed"
+ },
+ "p036-037": {
+  "pages": "Pages 36–37",
+  "state": "closed"
+ },
+ "p038-039": {
+  "pages": "Pages 38–39",
+  "state": "closed"
+ },
+ "p040-041": {
+  "pages": "Pages 40–41",
+  "state": "closed"
+ },
+ "p042-043": {
+  "pages": "Pages 42–43",
+  "state": "closed"
+ },
+ "p044-045": {
+  "pages": "Pages 44–45",
+  "state": "closed"
+ },
+ "p046-047": {
+  "pages": "Pages 46–47",
+  "state": "closed"
+ },
+ "p048-049": {
+  "pages": "Pages 48–49",
+  "state": "closed"
+ },
+ "p050-051": {
+  "pages": "Pages 50–51",
+  "state": "closed"
+ },
+ "p052-053": {
+  "pages": "Pages 52–53",
+  "state": "closed"
+ },
+ "p054-055": {
+  "pages": "Pages 54–55",
+  "state": "closed"
+ },
+ "p056-057": {
+  "pages": "Pages 56–57",
+  "state": "closed"
+ },
+ "p058-059": {
+  "pages": "Pages 58–59",
+  "state": "closed"
+ },
+ "p060-061": {
+  "pages": "Pages 60–61",
+  "state": "closed"
+ },
+ "p062-063": {
+  "pages": "Pages 62–63",
+  "state": "closed"
+ },
+ "p064-065": {
+  "pages": "Pages 64–65",
+  "state": "closed"
+ },
+ "p066-067": {
+  "pages": "Pages 66–67",
+  "state": "closed"
+ },
+ "p068-069": {
+  "pages": "Pages 68–69",
+  "state": "closed"
+ },
+ "p070-071": {
+  "pages": "Pages 70–71",
+  "state": "closed"
+ },
+ "p072-073": {
+  "pages": "Pages 72–73",
+  "state": "closed"
+ },
+ "p074-075": {
+  "pages": "Pages 74–75",
+  "state": "closed"
+ },
+ "p076-077": {
+  "pages": "Pages 76–77",
+  "state": "closed"
+ },
+ "p078-079": {
+  "pages": "Pages 78–79",
+  "state": "closed"
+ },
+ "p080-081": {
+  "pages": "Pages 80–81",
+  "state": "closed"
+ },
+ "p082-083": {
+  "pages": "Pages 82–83",
+  "state": "closed"
+ },
+ "p084-085": {
+  "pages": "Pages 84–85",
+  "state": "closed"
+ },
+ "p086-087": {
+  "pages": "Pages 86–87",
+  "state": "closed"
+ },
+ "p088-089": {
+  "pages": "Pages 88–89",
+  "state": "closed"
+ },
+ "p090-091": {
+  "pages": "Pages 90–91",
+  "state": "closed"
+ },
+ "p092-093": {
+  "pages": "Pages 92–93",
+  "state": "closed"
+ },
+ "p094-095": {
+  "pages": "Pages 94–95",
+  "state": "closed"
+ },
+ "p096-097": {
+  "pages": "Pages 96–97",
+  "state": "closed"
+ },
+ "p098-099": {
+  "pages": "Pages 98–99",
+  "state": "closed"
+ },
+ "p100": {
+  "pages": "Page 100",
+  "state": "closed"
+ },
+ "p002-003-open": {
+  "pages": "Pages 2–3",
+  "state": "open"
+ },
+ "p004-005-open": {
+  "pages": "Pages 4–5",
+  "state": "open"
+ },
+ "p020-021-open": {
+  "pages": "Pages 20–21",
+  "state": "open"
+ },
+ "p042-043-open": {
+  "pages": "Pages 42–43",
+  "state": "open"
+ },
+ "p066-067-open": {
+  "pages": "Pages 66–67",
+  "state": "open"
+ },
+ "p090-091-open": {
+  "pages": "Pages 90–91",
+  "state": "open"
+ },
+ "p094-095-open": {
+  "pages": "Pages 94–95",
+  "state": "open"
+ },
+ "p008-009-open": {
+  "pages": "Pages 8–9",
+  "state": "open"
+ },
+ "p016-017-open": {
+  "pages": "Pages 16–17",
+  "state": "open"
+ },
+ "p018-019-open": {
+  "pages": "Pages 18–19",
+  "state": "open"
+ },
+ "p022-023-open": {
+  "pages": "Pages 22–23",
+  "state": "open"
+ },
+ "p030-031-open": {
+  "pages": "Pages 30–31",
+  "state": "open"
+ },
+ "p032-033-open": {
+  "pages": "Pages 32–33",
+  "state": "open"
+ },
+ "p036-037-open": {
+  "pages": "Pages 36–37",
+  "state": "open"
+ },
+ "p038-039-open": {
+  "pages": "Pages 38–39",
+  "state": "open"
+ },
+ "p040-041-open": {
+  "pages": "Pages 40–41",
+  "state": "open"
+ },
+ "p046-047-open": {
+  "pages": "Pages 46–47",
+  "state": "open"
+ },
+ "p056-057-open": {
+  "pages": "Pages 56–57",
+  "state": "open"
+ },
+ "p058-059-open": {
+  "pages": "Pages 58–59",
+  "state": "open"
+ },
+ "p064-065-open": {
+  "pages": "Pages 64–65",
+  "state": "open"
+ },
+ "p068-069-open": {
+  "pages": "Pages 68–69",
+  "state": "open"
+ },
+ "p072-073-open": {
+  "pages": "Pages 72–73",
+  "state": "open"
+ },
+ "p076-077-open": {
+  "pages": "Pages 76–77",
+  "state": "open"
+ },
+ "p084-085-open": {
+  "pages": "Pages 84–85",
+  "state": "open"
+ },
+ "p086-087-open": {
+  "pages": "Pages 86–87",
+  "state": "open"
+ },
+ "p092-093-open": {
+  "pages": "Pages 92–93",
+  "state": "open"
+ }
+}

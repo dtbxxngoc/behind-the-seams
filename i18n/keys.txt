@@ -1,0 +1,867 @@
+0	Skip to content
+1	<sup>02</sup>Investigation
+2	<sup>03</sup>Campaign
+3	<sup>04</sup>Book
+4	<sup>05</sup>Resistance
+5	<sup>06</sup>RE:WEAR
+6	<sup>07</sup>About
+7	<b>EN</b><span>/</span>VI
+8	Menu
+9	<sup>01</sup><span>Home</span>
+10	<sup>02</sup><span>Investigation</span>
+11	<sup>03</sup><span>Campaign</span>
+12	<sup>04</sup><span>Book</span>
+13	<sup>05</sup><span>Resistance</span>
+14	<sup>06</sup><span>RE:WEAR</span>
+15	<sup>07</sup><span>About</span>
+16	<sup>08</sup><span>Sources</span>
+17	<sup>VI</sup><span>Tiếng Việt</span>
+18	The other side of fashion.
+19	<span class="cap">B</span>ehind the <em class="scr">project.</em>
+20	BEHIND THE SEAMS is an independent graphic design graduation project examining how visual communication can expose the hidden systems behind fast fashion.
+21	Through original photography, conceptual campaign imagery, experimental editorial design and interactive experiences, the project challenges the distance between what we wear and what it takes to create it.
+22	It uses the language of fashion to investigate fashion itself.
+23	Reveal the hidden human and environmental costs of fast fashion.
+24	Examine the psychological influences behind consumption.
+25	Translate complex information into accessible visual storytelling.
+26	Encourage garment awareness, longevity and repair.
+27	Connect physical and digital campaign experiences.
+28	Encourage individual action without overlooking systemic responsibility.
+29	[ Credits ]
+30	Creative Direction
+31	To be provided
+32	Graphic Design
+33	Editorial Design
+34	Photography
+35	Models
+36	Additional Production
+37	University
+38	Contact
+39	Where the numbers <em class="scr">come from.</em>
+40	Figures come from the Evidence Register in the book (V5, pages 78–79). Page numbers refer to Fashionopolis unless stated. Historical figures are marked with their year and must not be read as current facts.
+41	Book page
+42	Figure
+43	Source
+44	Limit
+45	100 billion made, 20% unsold
+46	Thomas, p. 7
+47	Estimate, 2019
+48	80 billion acquired; 68 each, USA
+49	Thomas, p. 3
+50	Seven wears
+51	Thomas, Introduction
+52	Average, origin unclear
+53	One third buy every two weeks
+54	Thomas, p. 36
+55	Kurt Salmon survey
+56	Up to 2,700 litres
+57	Thomas, p. 7, citing WWF
+58	Growing cotton only
+59	5–6 weeks; 4 and 17 visits
+60	Thomas, pp. 34–35
+61	Zara, 2001 and later
+62	Under 2% earn a living wage
+63	Thomas, p. 6
+64	Global estimate
+65	Nearly 20% of water pollution
+66	Thomas, p. 6, citing World Bank
+67	Industrial only
+68	300 million jeans, Xintang
+69	Thomas, p. 77
+70	Before 2019
+71	400 pairs a day; 2.5 million workers
+72	Thomas, pp. 75–77
+73	Vietnam, 2018
+74	Up to 40% of fibres reach water
+75	UCSB, 2016
+76	1,134 dead, about 2,500 injured
+77	Thomas, p. 58
+78	Rana Plaza, 2013
+79	97,000 faults; 900 closed; $1.2 bn
+80	Thomas, p. 61
+81	Bangladesh, to 2018
+82	$38, then $95 a month
+83	2013 and 2019
+84	200 million #ootd posts
+85	Thomas, p. 244
+86	Late 2018
+87	1% becomes clothing again
+88	Thomas, p. 189
+89	Quoted in 2017
+90	20–30% lower footprint
+91	Fixing Fashion (2019)
+92	UK clothing
+93	[ References ]
+94	Festinger, L. (1957) A Theory of Cognitive Dissonance. Stanford University Press.
+95	Liberman, N. and Trope, Y. (2008) The psychology of transcending the here and now. Science, 322, 1201–1205.
+96	Regulation (EU) 2024/1781 of the European Parliament and of the Council.
+97	Thomas, D. (2019) Fashionopolis: The Price of Fast Fashion and the Future of Clothes. New York: Penguin Press.
+98	UK Parliament, Environmental Audit Committee (2019) Fixing Fashion: Clothing Consumption and Sustainability.
+99	[ Artwork ]
+100	All photography, photomanipulation, posters, book layouts and graphic elements are original work for BEHIND THE SEAMS. Campaign images are staged and conceptual. They are not documentary evidence.
+101	[ Marked for review before publishing ]
+102	<b>Material alternatives and their limits.</b> Summaries written for this website. Check wording against the book before publishing.
+103	<b>Dopamine is associated with learning, motivation and reward anticipation.</b> Needs a source before publishing.
+104	<span class="cap">T</span>he seam <em class="scr">does not</em> end here.
+105	Every garment has a past.
+106	What happens next becomes part of its story too.
+107	Keep it.<br/>Mend it.<br/>Pass it on.
+108	Home
+109	Investigation
+110	Campaign
+111	Book
+112	Resistance
+113	RE:WEAR
+114	About
+115	Sources
+116	Credits
+117	#BehindTheSeams<br/>#LookBeyondTheLabel<br/>#REWEAR<br/>#SwapMoreShopLess
+118	Graduation project by Đinh Trần Bảo Ngọc, University of Greenwich (FPT). Images are staged campaign artwork.
+119	Close
+120	Behind the Seams, home
+121	Main
+122	Tiếng Việt
+123	Footer
+124	Enlarged image
+125	About and sources — Behind the Seams
+126	The price is not the cost.
+127	[ Experimental interactive editorial book ]
+128	<span>A garment,</span><em class="scr">taken apart.</em>
+129	A book you don't just read.<br/><em class="scr">A truth you uncover.</em>
+130	<span class="lbl">[ Digital layout renders of working draft V5. Not photographs of a printed book. ]</span>
+131	The BEHIND THE SEAMS editorial book transforms research into a physical investigation.
+132	Inspired by the construction and deconstruction of garments, it uses material, typography, photography and interactive mechanisms to expose what conventional fashion imagery leaves unseen.
+133	The publication invites readers to examine, unfold, pull, rotate, reveal and reconstruct.
+134	<span>Explore selected spreads</span><i aria-hidden="true">→</i>
+135	[ Six-part structure ]
+136	The Surface
+137	What the picture wants you to see.
+138	The Rise
+139	How new became normal.
+140	The Inside
+141	Every layer has a cost.
+142	The Illusion
+143	Why buying feels harmless.
+144	The Future
+145	What can be fixed.
+146	The Resistance
+147	Keep it. Mend it. Pass it on.
+148	Read it <em class="scr">with your hands.</em>
+149	Ten mechanisms. Switch each one between closed and open to see what the page hides.
+150	Examine
+151	A garment examination booklet invites readers to look closely at the clothing they are wearing.
+152	Closed
+153	Open
+154	Uncrop
+155	A cropped fashion photograph conceals the accumulation of clothing beneath the model. Removing the cover reveals the complete composition.
+156	A familiar price tag unfolds into a hidden receipt.
+157	Pull
+158	A waterfall mechanism translates the historical seven-wear estimate into a physical sequence.
+159	Trace
+160	An extendable strip follows the garment through its production journey.
+161	Measure
+162	A measuring-tape mechanism compares historical fashion production lead times.
+163	Layer
+164	Nested garment-pattern pages reveal different human and material costs.
+165	Filter
+166	A translucent red film changes what can be read on the page.
+167	Reconstruct
+168	Removable garment components show a shirt designed to come apart.
+169	Rotate
+170	A rotating wheel connects purchase price to repeated use.
+171	[ Selected spreads ]
+172	The <em class="scr">evidence</em> pile.
+173	Twelve spreads from the working draft. Pick one up to look closer.
+174	Digital layout renders of working draft V5. Not photographs of a printed book.
+175	Spread
+176	Click a spread to bring it forward.
+177	Enlarge
+178	<span class="cap">T</span>he object.
+179	<span>PLACEHOLDER</span><b>Photograph: the garment-inspired enclosure</b>
+180	<span>PLACEHOLDER</span><b>Photograph: opening the package</b>
+181	<span>PLACEHOLDER</span><b>Photograph: exposed red stitching</b>
+182	<span>PLACEHOLDER</span><b>Photograph: paper and fabric materials</b>
+183	Photographs of the printed book and its packaging will appear here once they are made.
+184	Enlarge the cover
+185	Back and front cover of the book, layout render
+186	Photograph: the garment-inspired enclosure
+187	Photograph: opening the package
+188	Photograph: exposed red stitching
+189	Photograph: paper and fabric materials
+190	The book — Behind the Seams
+191	<span><span class="cap">S</span>ixteen images.</span><em class="scr">More than sixteen questions.</em>
+192	Fashion advertising usually asks you to desire something.
+193	These images ask you to question it.
+194	The campaign transforms familiar fashion imagery into surreal visual metaphors about consumption, labour, hidden costs and the possibility of change.
+195	All 16
+196	The Price Is Not the Cost
+197	Hidden costs
+198	[The Surface]
+199	Tip of the Haul
+200	Overconsumption and selective visibility
+201	Free Fall
+202	The hidden systems supporting cheap fashion
+203	[The Rise]
+204	The Shift Never Ends
+205	Invisible and repeated human labour
+206	[The Inside]
+207	River to Wear
+208	Water and textile processing
+209	The Other Side
+210	Hidden production systems
+211	No More Loose Ends
+212	Circularity, repair and material recovery
+213	[The Future]
+214	Your Footprint
+215	Textile waste
+216	Who Is Behind You?
+217	The human connection behind clothing
+218	They Are Circling
+219	Trend cycles and constant commercial attention
+220	[The Illusion]
+221	Layered Look
+222	Perceived obsolescence
+223	Who Is Shopping Who?
+224	Consumer desire and behavioural influence
+225	Overtime
+226	Working hours and production pressure
+227	[The Rise] [The Inside]
+228	Next Big Drop
+229	Discounts, promotion and artificial urgency
+230	Same Shirt, Next Life
+231	Repair, reuse and reconstruction
+232	[The Future] [The Resistance]
+233	Barcode
+234	Commodification and missing information
+235	[The Inside] [The Future]
+236	Theme
+237	Visual subject
+238	[ Related posters ]
+239	← Prev
+240	Copy link
+241	Next →
+242	<span class="cap">T</span>he conversation <em class="scr">continues.</em>
+243	Social media artwork has not been supplied yet. These frames hold its place and show the planned categories. No posts or numbers here are real.
+244	<span aria-hidden="true" class="soc__av"></span>behindtheseams
+245	<span>PLACEHOLDER</span><b class="d">Campaign teasers</b>
+246	<span>PLACEHOLDER</span><b class="d">Poster releases</b>
+247	<span>PLACEHOLDER</span><b class="d">Educational carousels</b>
+248	<span>PLACEHOLDER</span><b class="d">Behind the scenes</b>
+249	<span>PLACEHOLDER</span><b class="d">Garment examination</b>
+250	<span>PLACEHOLDER</span><b class="d">Repair tutorials</b>
+251	<span>PLACEHOLDER</span><b class="d">Conscious shopping</b>
+252	<span>PLACEHOLDER</span><b class="d">RE:WEAR</b>
+253	<span>PLACEHOLDER</span><b class="d">Exhibition</b>
+254	Poster collection
+255	Filter by chapter
+256	Poster 01: The Price Is Not the Cost
+257	Poster 02: Tip of the Haul
+258	Poster 03: Free Fall
+259	Poster 04: The Shift Never Ends
+260	Poster 05: River to Wear
+261	Poster 06: The Other Side
+262	Poster 07: No More Loose Ends
+263	Poster 08: Your Footprint
+264	Poster 09: Who Is Behind You?
+265	Poster 10: They Are Circling
+266	Poster 11: Layered Look
+267	Poster 12: Who Is Shopping Who?
+268	Poster 13: Overtime
+269	Poster 14: Next Big Drop
+270	Poster 15: Same Shirt, Next Life
+271	Poster 16: Barcode
+272	Previous poster
+273	Next poster
+274	Previous category
+275	Next category
+276	The campaign — Behind the Seams
+277	<span class="lbl">[ look 01 ]</span><span class="hero__price d">199K</span><span class="hero__desc">black knit, mini skirt</span>
+278	<span class="lbl">[ look 02 ]</span><span class="hero__price d">199K</span><span class="hero__desc">white rib, layered denim</span>
+279	<span class="lbl">[ look 03 ]</span><span class="hero__price d">199K</span><span class="hero__desc">black tee, wide denim</span>
+280	<span class="lbl">[ look 04 ]</span><span class="hero__price d">199K</span><span class="hero__desc">black knit, boots</span>
+281	<span class="lbl">[ look 05 ]</span><span class="hero__price d">199K</span><span class="hero__desc">white rib, tied shirt</span>
+282	[ Collection 01 — The other side of fashion ]
+283	<span class="hero__l1"><span class="cap">T</span>he price</span><span class="hero__l2"><em class="scr">is not the</em></span><span class="hero__l3"><span class="cap">C</span>ost.</span>
+284	You see the colour, the fit and the price. But every garment carries a story that begins long before it reaches your wardrobe.
+285	Look beyond the image. Follow the seam.
+286	<span>Uncover the other side</span><i aria-hidden="true">↓</i>
+287	<span>Explore the campaign</span><i aria-hidden="true">→</i>
+288	Pause
+289	[ The other side of fashion ]
+290	[ Start here ]
+291	<span>Four ways in,</span> <em class="scr">five minutes.</em>
+292	Behind the Seams is a graduation campaign about fast fashion. It does not ask you to stop buying clothes. It asks you to look at one garment more carefully before the next click.
+293	<a href="#opening"><span class="guide__n d">01</span><span class="guide__s d">Look at the price</span><span class="guide__d">Turn the 199K tag below and see what an ordinary receipt leaves out.</span><span class="guide__go lbl">Turn the tag →</span></a>
+294	<a href="investigation.html"><span class="guide__n d">02</span><span class="guide__s d">Follow one T-shirt</span><span class="guide__d">Six short chapters take one garment from the cotton field to your wardrobe and beyond.</span><span class="guide__go lbl">Start the investigation →</span></a>
+295	<a href="campaign.html"><span class="guide__n d">03</span><span class="guide__s d">See the campaign</span><span class="guide__d">Sixteen posters and an 80-page interactive book. Each one opens a single hidden cost.</span><span class="guide__go lbl">See the posters →</span></a>
+296	<a href="resistance.html"><span class="guide__n d">04</span><span class="guide__s d">Do something small</span><span class="guide__d">Work out what a garment costs per wear, then keep it, mend it or swap it.</span><span class="guide__go lbl">Try the tools →</span></a>
+297	Tip: anything outlined in red can be clicked, dragged or turned.
+298	<span>It cost 199K.</span><em class="scr">Who paid the rest?</em>
+299	A price tag tells you what you pay. It rarely tells you everything that went into making the garment.
+300	The materials. The working hours. The water. The waste.
+301	What we see is the price. What remains hidden is the cost.
+302	199,000 VND is an illustrative retail price, not the verified price or production cost of a particular garment.
+303	Shirt
+304	Turn the tag
+305	<span>Hidden receipt</span><span>No. 000199</span>
+306	Item
+307	Cost
+308	Retail price
+309	199,000 VND
+310	Cotton and materials
+311	Undisclosed
+312	Water
+313	Unknown
+314	Dye and chemicals
+315	Labour: hours and wages
+316	Shipping
+317	End of life
+318	<span>Paid at till</span><span>199,000 VND</span>
+319	<span>Total cost</span><span>Not on this receipt</span>
+320	The price <em class="scr">is not</em> the cost.
+321	199,000 VND is an illustrative retail price. This receipt does not invent a total for the costs it cannot see.
+322	[ Experience 01 ]
+323	What was <em class="scr">left out</em> of the frame?
+324	A T-shirt appears on your screen.
+325	You see its colour, its fit and the person wearing it.
+326	You do not necessarily see the cotton field, the dye bath or the person at the sewing machine.
+327	The photograph ends at the edge of the garment.
+328	The story does not.
+329	<span class="cap">T</span>he innocence <em class="scr">illusion.</em>
+330	<span>The picture ended.</span><span><em class="scr">The story did not.</em></span>
+331	<span>Drag to uncrop</span>
+332	Show the whole picture
+333	Fashion
+334	has <em class="scr">another</em>
+335	side.
+336	Behind the Seams is an independent visual investigation into the systems behind fast fashion.
+337	Through editorial design, photography, conceptual imagery and interactive experiences, the campaign examines what happens before, during and after a garment enters our wardrobe.
+338	You do not need to stop loving fashion.<br/><em class="scr">You need to see more of it.</em>
+339	<span>Begin the investigation</span><i aria-hidden="true">→</i>
+340	<span>Look</span><span>closer.</span>
+341	<b>01</b> The Price Is Not the Cost<em>Who paid the rest?</em>
+342	<b>02</b> Tip of the Haul<em>How much of your wardrobe do you actually wear?</em>
+343	<b>05</b> River to Wear<em>What did it take to make your jeans?</em>
+344	<b>09</b> Who Is Behind You?<em>Whose work is behind your look?</em>
+345	<b>12</b> Who Is Shopping Who?<em>Who is in control?</em>
+346	<b>15</b> Same Shirt, Next Life<em>What can you create from what already exists?</em>
+347	<a class="btn btn--line" href="campaign.html"><span>All sixteen posters</span><i aria-hidden="true">→</i></a>
+348	[ The book — working draft V5 ]
+349	A garment, <em class="scr">taken apart.</em>
+350	An interactive editorial book that exposes the hidden layers of an ordinary garment through photography, typography, research and physical interaction.
+351	<span>Explore the book</span><i aria-hidden="true">→</i>
+352	Cover
+353	Keep it.
+354	<em class="scr">Mend it.</em>
+355	Pass it on.
+356	Understanding the problem is only the beginning.
+357	The next life of a garment can begin with what you already own.
+358	<span>Discover RE:WEAR</span><i aria-hidden="true">→</i>
+359	Introduction
+360	Campaign looks
+361	carousel
+362	slide
+363	Campaign look 1: black knit, mini skirt
+364	Campaign look 2: white rib, layered denim
+365	Campaign look 3: black tee, wide denim
+366	Campaign look 4: black knit, boots
+367	Campaign look 5: white rib, tied shirt
+368	Previous look
+369	Next look
+370	Pause looks
+371	Poster 02, Tip of the Haul: a model posing on a mountain of discarded clothes
+372	Uncrop the photograph
+373	Cropped
+374	Campaign photograph: model in a black knit
+375	Campaign photograph: hands at a sewing machine
+376	Book, Covers
+377	The price is not the cost — Behind the Seams
+378	<span><span class="cap">F</span>ollow</span><em class="scr">the seam.</em>
+379	One garment. Six parts. A story that extends far beyond the wardrobe.
+380	Explore the systems behind fashion, from the image that makes us desire it to the people and resources that make it possible.
+381	<span>The</span> <em class="scr">Surface</em>
+382	Fast fashion begins with an attractive image.
+383	The studio is clean. The garment is new. The price is accessible.
+384	Everything outside that image becomes easy to forget.
+385	<span class="lbl">[ Chapter opener in the book ]</span>
+386	Outside the Frame
+387	Fashion photography communicates appearance while leaving much of the production process outside the frame.
+388	The garment appears complete, desirable and separate from the people and resources behind it.
+389	Look beyond the cropped image.
+390	Where was it made?
+391	Who made it?
+392	What is it made of?
+393	What happens after we stop wearing it?
+394	The Hidden Receipt
+395	199K is only the first line.
+396	The purchase price is only one part of a garment's story.
+397	Materials, labour, water, chemical processes, transport and disposal are rarely visible together on a retail price tag.
+398	Some of these costs can be measured. Others remain unknown or undisclosed.
+399	The Disposable Wardrobe
+400	How much is enough?
+401	A garment can become unwanted long before it becomes unusable.
+402	Physical obsolescence occurs when clothing no longer performs its function.
+403	Perceived obsolescence occurs when clothing no longer feels desirable, even though it can still be worn.
+404	How many times did you wear the last thing you bought?
+405	Trace the Garment
+406	The journey does not begin in the store.
+407	Field → Spin → Dye → Cut → Sew → Ship → Sell → Wear.
+408	Each stage connects materials, people and decisions.
+409	The country printed on a label cannot necessarily explain the entire journey.
+410	Follow <em class="scr">the red</em> thread.
+411	<span class="lbl">[ Educational model, not the verified supply chain of one product ]</span>
+412	Field
+413	<span>PLACEHOLDER</span><b>Field photograph not supplied</b>
+414	Raw materials are grown, collected or produced.
+415	→ The fibre leaves the field as bales.
+416	Spin
+417	Fibres are processed into yarn.
+418	→ Yarn is woven or knitted into cloth.
+419	Dye
+420	Colour and finishing processes transform the textile.
+421	→ Finished cloth is sent to be cut.
+422	Cut
+423	Fabric is divided into garment-pattern pieces.
+424	→ The pieces travel to the sewing line.
+425	Sew
+426	Individual components are assembled into clothing.
+427	→ Finished garments are packed.
+428	Ship
+429	Garments are transported through distribution systems.
+430	→ Stock arrives at warehouses and shops.
+431	Sell
+432	The finished product enters the retail environment.
+433	→ Someone chooses it and takes it home.
+434	Wear
+435	The garment enters the consumer's life.
+436	What happens next is part of its story too.
+437	<span class="lbl">[ Related posters ]</span>
+438	01 The Price Is Not the Cost
+439	02 Tip of the Haul
+440	07 No More Loose Ends
+441	09 Who Is Behind You?
+442	<span>The</span> <em class="scr">Rise</em>
+443	Speed is not simply a characteristic of fast fashion.
+444	It is one of the principles around which the system is organised.
+445	Collections change. Consumers return. The cycle begins again.
+446	The Speed of Fashion
+447	Six months. Then five weeks.
+448	In a historical comparison from 2001, conventional fashion production took approximately six months to reach stores, while Zara could achieve a turnaround of around five to six weeks.
+449	Shorter production cycles can reduce certain inventory risks, but frequent new arrivals can also encourage more frequent purchasing.
+450	Evidence
+451	Claim
+452	About six months for conventional production; about five to six weeks at Zara.
+453	Thomas (2019), pp. 34–35
+454	Date
+455	2001 comparison
+456	Historical. Not today's timescale for every product.
+457	<span class="lbl">[ Historical comparison, 2001 ]</span>
+458	Conventional production
+459	<span class="sp__ticks"></span><span class="sp__end d">About six months</span>
+460	Zara, 2001
+461	<span class="sp__ticks"></span><span class="sp__end d">About five to six weeks</span>
+462	<span style="--x:0">0</span><span style="--x:4">4</span><span style="--x:8">8</span><span style="--x:12">12</span><span style="--x:16">16</span><span style="--x:20">20</span><span style="--x:24">24</span><span class="sp__u">weeks</span>
+463	Measure again
+464	A historical example. It does not mean every product today follows this timescale.
+465	The Feedback Machine
+466	Observe. Test. Measure. Repeat.
+467	Retail information travels back through the supply chain.
+468	Successful products are reordered. Less successful products are replaced.
+469	For the consumer, constant change creates another reason to return.
+470	Made in How Many Places?
+471	A garment may pass through several countries and suppliers before it reaches the store.
+472	The fabric, dyeing, cutting, sewing and finishing do not necessarily occur in the same place.
+473	Understanding the complete chain requires more information than a single label.
+474	Pressure Travels Downwards
+475	When prices are pushed down and deadlines become shorter, pressure moves through the supply chain.
+476	People with less bargaining power may have fewer opportunities to resist it.
+477	The brand.
+478	The supplier.
+479	The subcontractor.
+480	The worker.
+481	03 Free Fall
+482	06 The Other Side
+483	11 Layered Look
+484	14 Next Big Drop
+485	<span>The</span> <em class="scr">Inside</em>
+486	A seam has two sides.
+487	One is visible.
+488	The other holds everything together.
+489	Look inside the garment.
+490	Water You Never See
+491	Before it is blue, it is water.
+492	Cotton cultivation and textile processing require water.
+493	One historical estimate suggests that growing enough cotton for a T-shirt can require up to 2,700 litres.
+494	Actual impacts vary according to farming practices, geographical conditions and water availability.
+495	<b class="d">2,700</b><span class="scr">litres</span><small>Up to, for the cotton in one T-shirt. Historical estimate.</small>
+496	The Making of Denim
+497	The worn appearance of new denim can be created through industrial dyeing and finishing processes.
+498	These processes may involve water, energy, chemicals and labour.
+499	The visible texture does not tell the whole story of the material.
+500	Washhouses near Ho Chi Minh City finished about 400 pairs a day; the industry employed about 2.5 million workers in Vietnam.
+501	Thomas (2019), pp. 75–77
+502	Observed 2018
+503	Conditions vary between factories.
+504	Every Wash Takes Something
+505	Clothing can release microscopic fibres during washing.
+506	Synthetic microfibres contribute to plastic pollution, while chemical impacts depend on the properties, management and disposal of the substances used.
+507	The garment's environmental story continues after it leaves the factory.
+508	Up to 40% of microfibres released in washing can reach rivers and seas.
+509	Thomas (2019), p. 7, citing UC Santa Barbara
+510	2016 study
+511	Synthetic fibres; not all microfibres are plastic.
+512	Human Cost
+513	Who is behind you?
+514	Every garment is the result of human work.
+515	The Rana Plaza disaster in Bangladesh in 2013 exposed severe failures in garment-industry safety and accountability.
+516	Worker protection depends on safe infrastructure, enforceable commitments, fair purchasing practices and the ability of workers to exercise their rights.
+517	24 April 2013<small>Rana Plaza, Savar, Bangladesh. Shown with type only. Campaign photographs are not used as evidence.</small>
+518	1,134 people died and about 2,500 were injured when Rana Plaza collapsed.
+519	Thomas (2019), p. 58
+520	24 April 2013
+521	Historical event.
+522	What Is a Living Wage?
+523	A minimum wage and a living wage are not necessarily the same.
+524	A living wage considers whether income can support basic living needs.
+525	Understanding the human cost of fashion requires looking beyond the lowest legal or commercial price.
+526	Fewer than 2% of garment workers earn a living wage.
+527	Thomas (2019), p. 6
+528	Global estimate, published 2019
+529	Global estimate; varies by country.
+530	The Afterlife
+531	Trends leave. Clothes do not.
+532	Discarded clothing may be resold, exported, repurposed, recycled or disposed of.
+533	Removing a garment from our wardrobe does not remove it from the world.
+534	04 The Shift Never Ends
+535	05 River to Wear
+536	08 Your Footprint
+537	13 Overtime
+538	16 Barcode
+539	<span>The</span> <em class="scr">Illusion</em>
+540	We do not always buy clothes because we need them.
+541	Sometimes we buy a feeling, an image or the possibility of becoming someone different.
+542	The Innocence Illusion
+543	Fashion appears complete, desirable and separate from the consequences of its production.
+544	When those consequences remain outside the frame, purchasing can feel harmless.
+545	The illusion is not necessarily created by one false statement.
+546	It can be created by everything that is missing.
+547	The Social Feed
+548	One post. Everything under it stays there.
+549	Fashion becomes part of self-expression and social comparison.
+550	Constant exposure to new outfits can create the impression that repeating clothes means falling behind.
+551	Your wardrobe should serve you, not the expectations of a feed.
+552	The Anticipation Loop
+553	See → Want → Buy → Wait → Receive → Repeat.
+554	The excitement of shopping can begin before a garment arrives.
+555	Dopamine is associated with learning, motivation and reward anticipation.
+556	The loop is an illustrative behavioural model, not a medical diagnosis.
+557	<b class="d">See</b>
+558	<b class="d">Want</b>
+559	<b class="d">Buy</b>
+560	<b class="d">Wait</b>
+561	<b class="d">Receive</b>
+562	<b class="d">Repeat</b>
+563	A new look appears: in a feed, an ad, on someone you follow.
+564	What would happen <em class="scr">if you interrupted</em> the loop?
+565	<span>Interrupt the loop</span><i aria-hidden="true">×</i>
+566	The loop stops where you pause. <a class="btn btn--line" href="#fortyeight"><span>Ask again in two days</span><i aria-hidden="true">→</i></a>
+567	An illustrative behavioural model, not a diagnosis.
+568	Both Can Be True
+569	I care about the environment. I also love a bargain.
+570	Both statements can exist in the same person.
+571	Budget, sizing, availability and incomplete information influence consumer decisions.
+572	Cognitive dissonance describes tension between beliefs and actions, rather than proving that someone is dishonest or morally defective.
+573	Cognitive dissonance: tension between beliefs and actions.
+574	Festinger, L. (1957)
+575	Theory, 1957
+576	A concept, not a judgement of a person.
+577	Wait 48 Hours
+578	Ask again in two days.
+579	Discounts and limited-time offers encourage quick decisions.
+580	Save the product. Close the app. Return to it in two days.
+581	Give yourself time to distinguish a temporary desire from a lasting need.
+582	[ Saved, not bought ]
+583	Ask again on <b class="fe__when">—</b>
+584	Where will I wear this, exactly?
+585	Yes
+586	Not sure
+587	No
+588	Think about it, then continue
+589	Do I own something that already does this job?
+590	Could I borrow it, swap for it or repair the old one?
+591	What is it made of, and can I look after it?
+592	Would I still want it if nobody saw it?
+593	This is not a test you can fail.
+594	The aim is a better decision, not a perfect person.
+595	Nothing you choose here is scored, sent or saved.
+596	Start again
+597	<span>PLACEHOLDER</span><b>Downloadable reminder card, waiting for approval</b>
+598	10 They Are Circling
+599	12 Who Is Shopping Who?
+600	<span>The</span> <em class="scr">Future</em>
+601	The system was built through decisions.
+602	Those decisions can be redesigned.
+603	Same Fabric. Better Process.
+604	Improved machinery, wastewater management, safer working conditions and responsible sourcing can change the way garments are produced.
+605	Innovation should be evaluated through its actual outcomes, not simply its novelty.
+606	A second washhouse used lasers, ozone and reused water; the floor was dry.
+607	Thomas (2019), pp. 78–79
+608	One site; fewer jobs, reported as safer.
+609	Material Alternatives
+610	Every alternative has potential and limits. None of them makes buying more harmless on its own.
+611	Naturally coloured cotton
+612	<b>+</b> Grown in shades that need less or no dyeing.
+613	<b>−</b> A small palette, and it is still cotton that needs water and land.
+614	Recycled textile fibres
+615	<b>+</b> Keeps existing material in use.
+616	<b>−</b> Mixed fibres are hard to separate, and fibres often shorten each time.
+617	Mycelium-based materials
+618	<b>+</b> A leather-like surface grown rather than raised.
+619	<b>−</b> Often bonded or coated, so not automatically biodegradable.
+620	Reused denim
+621	<b>+</b> The water and dye were spent long ago.
+622	<b>−</b> Depends on someone collecting, sorting and cutting it.
+623	Existing fabric offcuts
+624	<b>+</b> Turns factory waste into small parts.
+625	<b>−</b> Pieces are small and irregular, so design has to adapt.
+626	Source: needs review
+627	Material alternatives and their limits.
+628	Thomas (2019), pp. 78–80, 184–194; Business of Fashion; FashionUnited (2023)
+629	Summaries written for this website. Check wording against the book before publishing.
+630	Designed to Come Apart
+631	Circular design considers a garment's next life before its first life has ended.
+632	Can the garment be repaired?
+633	Can its components be replaced?
+634	Can its materials be recovered?
+635	More Than a Label
+636	A Digital Product Passport could connect a garment to information about its materials, production history, repair instructions and end-of-life options.
+637	A QR code alone cannot guarantee that the information is accurate.
+638	Transparency requires evidence and accountability.
+639	Digital Product Passports for textiles.
+640	Regulation (EU) 2024/1781
+641	A legal framework; requirements are phased in.
+642	15 Same Shirt, Next Life
+643	<span>The</span> <em class="scr">Resistance</em>
+644	In a system built on replacement, keeping something useful can become an act of resistance.
+645	You do not need a perfect wardrobe.
+646	Begin with one garment.
+647	Wear It More
+648	Price is what you pay once.
+649	Cost per wear reveals how the purchase price changes in relation to actual use.
+650	<span>Open Cost per wear</span><i aria-hidden="true">→</i>
+651	Mend It
+652	A missing button, an open seam or a small tear does not necessarily mean that a garment must be replaced.
+653	Repair preserves material, usefulness and personal history.
+654	<span>See five simple repairs</span><i aria-hidden="true">→</i>
+655	Pass It On
+656	A garment that no longer serves one person may be useful to another.
+657	Shared Responsibility
+658	Individual choices can contribute to change.
+659	They cannot replace the responsibility of brands, suppliers, policymakers and other institutions.
+660	Consumers should not be expected to carry the entire system alone.
+661	<a class="btn btn--red" href="rewear.html"><span>Give clothes another life</span><i aria-hidden="true">→</i></a>
+662	Six parts
+663	Enlarge the book's chapter opener
+664	Book chapter opener: The Surface
+665	Eight stages of a garment, scroll sideways
+666	Field photograph not supplied
+667	Spin: campaign photograph
+668	Dye: campaign photograph
+669	Sew: campaign photograph
+670	Ship: campaign photograph
+671	Sell: campaign photograph
+672	Wear: campaign photograph
+673	Previous stage
+674	Next stage
+675	Book chapter opener: The Rise
+676	Conventional production: About six months
+677	Zara, 2001: About five to six weeks
+678	Book chapter opener: The Inside
+679	Book chapter opener: The Illusion
+680	Your answer
+681	Downloadable reminder card, waiting for approval
+682	Book chapter opener: The Future
+683	Book chapter opener: The Resistance
+684	The investigation — Behind the Seams
+685	<span><span class="cap">T</span>he next move</span><em class="scr">is yours.</em>
+686	Understanding fashion's hidden systems is only the beginning.
+687	The next life of a garment can begin with a decision to keep it, repair it or share it.
+688	Change does not always require purchasing a new product.
+689	[01] Rewear
+690	Wear it again.
+691	An outfit does not lose its usefulness after being photographed.
+692	Rediscover the clothes you own. Restyle them, combine them differently and give them more opportunities to be worn.
+693	[02] Repair
+694	No more loose ends.
+695	A missing button or broken seam does not necessarily mean that a garment has reached the end of its life.
+696	Repair can preserve usefulness, personal history and material value.
+697	[03] Rethink
+698	Pause before you purchase.
+699	A more intentional decision begins with understanding what you need, what you already own and what alternatives are available.
+700	<span>The 48-hour rule</span><i aria-hidden="true">→</i>
+701	[04] Swap
+702	Same shirt. Next life.
+703	One person's forgotten garment can become another person's favourite.
+704	<span>RE:WEAR</span><i aria-hidden="true">→</i>
+705	[ Tool — Cost per wear ]
+706	The same shirt. <em class="scr">A different value.</em>
+707	Worn 5 times
+708	Worn 50 times
+709	<b class="d">39,800</b><span>VND per wear</span>
+710	This tool measures purchase cost per wear only. It does not calculate environmental impact, labour conditions or the total lifetime cost of a garment.
+711	[ Experience 07 ]
+712	Subject: <em class="scr">the shirt you are wearing.</em>
+713	Five places to look. Tap a point, then check your own garment.
+714	<span>01</span><span class="vh">Neck label</span>
+715	<span>02</span><span class="vh">Side seam</span>
+716	<span>03</span><span class="vh">Underarm</span>
+717	<span>04</span><span class="vh">Hem</span>
+718	<span>05</span><span class="vh">Surface</span>
+719	Neck label
+720	Can you read and understand it?
+721	Side seam
+722	Is the stitching intact?
+723	Underarm
+724	Has the fabric become thin?
+725	Hem
+726	Is it straight, secure or twisted?
+727	Surface
+728	Are there signs of pilling or wear?
+729	No score. The aim is to notice your clothes, not to grade them.
+730	No more <em class="scr">loose ends.</em>
+731	Running stitch
+732	Quick seams and tacking.
+733	Backstitch
+734	A strong seam by hand.
+735	Whip stitch
+736	Closing an open edge or hem.
+737	Cross stitch
+738	Visible mending over thin fabric.
+739	Button replacement
+740	Four holes, a shank and a knot.
+741	Simplified diagrams drawn for the prototype. Replace with the supplied repair instructions when ready.
+742	Shared <em class="scr">responsibility.</em>
+743	You do not need a perfect wardrobe.<br/><em class="scr">You need one garment and a reason to keep it.</em>
+744	<span>Give clothes another life</span><i aria-hidden="true">→</i>
+745	Mend it.
+746	Purchase price (VND)
+747	Number of wears
+748	Looked at it
+749	Number of wears, slider
+750	Examples
+751	The resistance — Behind the Seams
+752	<span class="tagmini"><b>RE:WEAR</b><i>Story tag</i></span>
+753	Proposed campaign activation
+754	<span class="rwh__name">RE:WEAR</span><span>New to you.</span><em class="scr">Not new to Earth.</em>
+755	Give clothes another life.
+756	RE:WEAR is the participatory activation of BEHIND THE SEAMS.
+757	It creates an opportunity to exchange garments, preserve their stories and rediscover fashion through clothing that already exists.
+758	It connects the campaign's investigation with a practical action.
+759	<span>Explore the activation</span><i aria-hidden="true">→</i>
+760	[ Activation journey ]
+761	<span class="cap">D</span>rop
+762	Bring up to three clean, wearable garments that you no longer need, subject to the confirmed event rules.
+763	<span class="cap">C</span>heck
+764	Inspect the garment's condition. Check the seams, zips, stains and signs of damage. Small repairable faults may be directed to a mending area if this service is available.
+765	<span class="cap">T</span>ag
+766	Record the garment's story. Where did it come from? How long did you keep it? Why are you passing it on?
+767	<span class="cap">S</span>wap
+768	One eligible garment in. One token out. One token. One garment.
+769	<span class="cap">W</span>ear
+770	Continue the garment's story. Wear it, care for it and pass it on when appropriate.
+771	Every garment has a past.<br/><em class="scr">Give it a future.</em>
+772	Write a garment's story on the tag. It stays on this screen: nothing is sent or saved.
+773	Prototype tag. The final Story Tag design has not been supplied.
+774	RE:WEAR <span>Story tag</span>
+775	<span>PLACEHOLDER</span><b>Swap token design not supplied</b>
+776	Swap token. One eligible garment in, one token out.
+777	<span>PLACEHOLDER</span><b>Booth mockup not supplied</b>
+778	Booth concept. Shown only once an approved mockup exists.
+779	<span class="lbl">[ RE:WEAR in the book, pages 74–75 ]</span>
+780	RE:WEAR — Clothes Swap Activation
+781	To be confirmed
+782	Location
+783	Registration
+784	Results will appear here only after a real event: garments accepted, garments exchanged, participants and repairs. No savings are estimated.
+785	Swapping will not repair the entire fashion industry.<br/>It can remove one reason to order another garment.<br/>Your choice matters, and it should not have to carry everything.
+786	Previous life
+787	Favourite memory
+788	Repair note
+789	Next life
+790	Swap token design not supplied
+791	Booth mockup not supplied
+792	Enlarge the RE:WEAR spread
+793	RE:WEAR spread in the book
+794	RE:WEAR — Behind the Seams
+795	Fashion model, clothing rack, price tag and red translucent garment-pattern piece.
+796	The price tag records what you paid. It does not record everything that went into the garment.
+797	Who paid the rest?
+798	A fashion image above an iceberg-like accumulation of discarded garments.
+799	One outfit becomes one photograph. Everything beneath it continues to exist.
+800	How much of your wardrobe do you actually wear?
+801	Models suspended beneath a parachute made from shopping receipts.
+802	Every bargain offers a little lift. The systems holding it up are rarely examined.
+803	What holds up your bargain?
+804	A sewing machine, worker and shadow.
+805	The hands change. The demand for another garment continues.
+806	Who keeps fashion moving?
+807	Water flowing from a shopping bag into denim.
+808	Before denim becomes blue, it passes through a material history that involves resources and industrial processes.
+809	What did it take to make your jeans?
+810	A fabric surface opening to reveal an industrial garment factory.
+811	The front is for the consumer. Behind it is an entire system of production.
+812	What exists behind the image?
+813	An infinity-shaped textile form connected to a sewing machine.
+814	Existing fabric can become the beginning of something else.
+815	What could this become next?
+816	A giant shoe footprint constructed from discarded textiles.
+817	What disappears from the wardrobe does not disappear from the world.
+818	Where does your fashion footprint end?
+819	A fashion model with the shadow of a garment worker.
+820	The person wearing a garment and the person making it are connected, even when neither knows the other.
+821	Whose work is behind your look?
+822	Flying fashion objects and repeated NEW DROP messages.
+823	The next desirable product can appear before the previous purchase has lost its packaging.
+824	Are you choosing the trend, or is the trend choosing you?
+825	A model standing above accumulated layers of clothing.
+826	Last week's trend becomes another layer of material that still exists.
+827	How many layers of yesterday are you keeping?
+828	Models being pulled towards an oversized shopping bag.
+829	A shopping decision can become a repeated response to novelty, pressure and external expectations.
+830	Who is in control?
+831	A sewing machine, oversized clock and red thread.
+832	A shorter deadline can move pressure into the working lives of the people who make garments.
+833	Whose time makes fast fashion fast?
+834	A cloud of thread raining sale tags.
+835	Another bargain can make waiting feel like missing out.
+836	Would you still want it without the sale?
+837	A flower constructed from old denim and fabric.
+838	New possibilities do not always require newly produced materials.
+839	What can you create from what already exists?
+840	A model positioned behind oversized barcode lines.
+841	A barcode identifies a product. It does not automatically reveal the people or materials behind it.
+842	What information is missing from the code?
+843	The fibre leaves the field as bales.
+844	Yarn is woven or knitted into cloth.
+845	photography/photo-8876
+846	Finished cloth is sent to be cut.
+847	poster-layers/poster-05-raw
+848	The pieces travel to the sewing line.
+849	Finished garments are packed.
+850	photography/photo-8830
+851	Stock arrives at warehouses and shops.
+852	photography/photo-8504
+853	Someone chooses it and takes it home.
+854	photography/photo-9072
+855	photography/photo-9212
+856	See
+857	Want
+858	The image suggests a feeling, not just a garment.
+859	Buy
+860	One tap. The decision is over before it is examined.
+861	Wait
+862	Anticipation builds while the parcel travels.
+863	Receive
+864	The arrival rarely matches the expectation for long.
+865	Repeat
+866	The next image is already waiting.

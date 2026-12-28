@@ -1,0 +1,776 @@
+{
+  "name": "Behind the Seams",
+  "tagline": "The other side of fashion.",
+  "message": "The price is not the cost.",
+  "nav": [
+    {
+      "n": "01",
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "n": "02",
+      "label": "Investigation",
+      "href": "investigation.html"
+    },
+    {
+      "n": "03",
+      "label": "Campaign",
+      "href": "campaign.html"
+    },
+    {
+      "n": "04",
+      "label": "Book",
+      "href": "book.html"
+    },
+    {
+      "n": "05",
+      "label": "Resistance",
+      "href": "resistance.html"
+    },
+    {
+      "n": "06",
+      "label": "RE:WEAR",
+      "href": "rewear.html"
+    },
+    {
+      "n": "07",
+      "label": "About",
+      "href": "about.html"
+    }
+  ],
+  "hashtags": [
+    "#BehindTheSeams",
+    "#LookBeyondTheLabel",
+    "#REWEAR",
+    "#SwapMoreShopLess"
+  ],
+  "social": [],
+  "home": {
+    "hero": {
+      "copy": [
+        "You see the colour, the fit and the price. But every garment carries a story that begins long before it reaches your wardrobe.",
+        "Look beyond the image. Follow the seam."
+      ],
+      "cta": {
+        "label": "Uncover the other side",
+        "href": "#opening"
+      },
+      "cta2": {
+        "label": "Explore the campaign",
+        "href": "campaign.html"
+      },
+      "looks": [
+        {
+          "img": "photography/cutout-8722",
+          "tags": [
+            "look 01",
+            "black knit, mini skirt"
+          ]
+        },
+        {
+          "img": "photography/cutout-9097",
+          "tags": [
+            "look 02",
+            "white rib, layered denim"
+          ]
+        },
+        {
+          "img": "photography/cutout-8685",
+          "tags": [
+            "look 03",
+            "black tee, wide denim"
+          ]
+        },
+        {
+          "img": "photography/cutout-8776",
+          "tags": [
+            "look 04",
+            "black knit, boots"
+          ]
+        },
+        {
+          "img": "photography/cutout-9100",
+          "tags": [
+            "look 05",
+            "white rib, tied shirt"
+          ]
+        }
+      ],
+      "back": "photography/cutout-9218"
+    },
+    "opening": {
+      "title": [
+        "It cost 199K.",
+        "Who paid the rest?"
+      ],
+      "body": [
+        "A price tag tells you what you pay. It rarely tells you everything that went into making the garment.",
+        "The materials. The working hours. The water. The waste.",
+        "What we see is the price. What remains hidden is the cost."
+      ],
+      "note": "199,000 VND is an illustrative retail price, not the verified price or production cost of a particular garment."
+    },
+    "frame": {
+      "title": "What was left out of the frame?",
+      "body": [
+        "A T-shirt appears on your screen.",
+        "You see its colour, its fit and the person wearing it.",
+        "You do not necessarily see the cotton field, the dye bath or the person at the sewing machine.",
+        "The photograph ends at the edge of the garment.",
+        "The story does not."
+      ],
+      "statement": "The innocence illusion.",
+      "img": "poster-layers/poster-02-raw",
+      "closing": [
+        "The picture ended.",
+        "The story did not."
+      ]
+    },
+    "intro": {
+      "title": [
+        "Fashion",
+        "has another",
+        "side."
+      ],
+      "body": [
+        "Behind the Seams is an independent visual investigation into the systems behind fast fashion.",
+        "Through editorial design, photography, conceptual imagery and interactive experiences, the campaign examines what happens before, during and after a garment enters our wardrobe."
+      ],
+      "kicker": [
+        "You do not need to stop loving fashion.",
+        "You need to see more of it."
+      ],
+      "cta": {
+        "label": "Begin the investigation",
+        "href": "investigation.html"
+      }
+    },
+    "preview": {
+      "title": "Look closer."
+    },
+    "book": {
+      "title": "A garment, taken apart.",
+      "body": "An interactive editorial book that exposes the hidden layers of an ordinary garment through photography, typography, research and physical interaction.",
+      "cta": {
+        "label": "Explore the book",
+        "href": "book.html"
+      },
+      "stack": [
+        "cover",
+        "p020-021",
+        "p016-017",
+        "p042-043",
+        "p066-067",
+        "p090-091"
+      ]
+    },
+    "action": {
+      "title": [
+        "Keep it.",
+        "Mend it.",
+        "Pass it on."
+      ],
+      "body": [
+        "Understanding the problem is only the beginning.",
+        "The next life of a garment can begin with what you already own."
+      ],
+      "cta": {
+        "label": "Discover RE:WEAR",
+        "href": "rewear.html"
+      }
+    },
+    "guide": {
+      "kicker": "Start here",
+      "title": [
+        "Four ways in,",
+        "five minutes."
+      ],
+      "intro": "Behind the Seams is a graduation campaign about fast fashion. It does not ask you to stop buying clothes. It asks you to look at one garment more carefully before the next click.",
+      "steps": [
+        {
+          "n": "01",
+          "t": "Look at the price",
+          "d": "Turn the 199K tag below and see what an ordinary receipt leaves out.",
+          "href": "#opening",
+          "cta": "Turn the tag"
+        },
+        {
+          "n": "02",
+          "t": "Follow one T-shirt",
+          "d": "Six short chapters take one garment from the cotton field to your wardrobe and beyond.",
+          "href": "investigation.html",
+          "cta": "Start the investigation"
+        },
+        {
+          "n": "03",
+          "t": "See the campaign",
+          "d": "Sixteen posters, a 100-page interactive book and a social media campaign. Each one opens a single hidden cost.",
+          "href": "campaign.html",
+          "cta": "See the posters"
+        },
+        {
+          "n": "04",
+          "t": "Do something small",
+          "d": "Work out what a garment costs per wear, then keep it, mend it or swap it.",
+          "href": "resistance.html",
+          "cta": "Try the tools"
+        }
+      ],
+      "hint": "Tip: anything outlined in red can be clicked, dragged or turned."
+    }
+  },
+  "campaign": {
+    "title": [
+      "Sixteen images.",
+      "More than sixteen questions."
+    ],
+    "body": [
+      "Fashion advertising usually asks you to desire something.",
+      "These images ask you to question it.",
+      "The campaign transforms familiar fashion imagery into surreal visual metaphors about consumption, labour, hidden costs and the possibility of change."
+    ],
+    "social": {
+      "title": "The conversation continues.",
+      "intro": "Nine Instagram posts in three phases: Conceal, Expose, Repair. Each post works on its own; together they lead from an attractive price to the next decision.",
+      "posts": [
+        {
+          "n": "01",
+          "phase": "Conceal",
+          "title": "Only 199K.",
+          "format": "Carousel · 3 slides",
+          "cta": "Swipe to discover the other side.",
+          "cover": "p01-01",
+          "slides": [
+            "p01-01",
+            "p01-02",
+            "p01-03"
+          ]
+        },
+        {
+          "n": "02",
+          "phase": "Conceal",
+          "title": "A better you.",
+          "format": "Carousel · 2 slides",
+          "cta": "What are you really buying?",
+          "cover": "p02-01",
+          "slides": [
+            "p02-01",
+            "p02-02"
+          ]
+        },
+        {
+          "n": "03",
+          "phase": "Conceal",
+          "title": "Outside the frame.",
+          "format": "Reel / carousel · 4 frames",
+          "cta": "Look beyond the frame.",
+          "cover": "p03-01",
+          "slides": [
+            "p03-01",
+            "p03-02",
+            "p03-03",
+            "p03-04"
+          ]
+        },
+        {
+          "n": "04",
+          "phase": "Expose",
+          "title": "The anatomy of a garment.",
+          "format": "Carousel · 7 slides",
+          "cta": "Swipe to uncover every layer.",
+          "cover": "p04-01",
+          "slides": [
+            "p04-01",
+            "p04-02",
+            "p04-03",
+            "p04-04",
+            "p04-05",
+            "p04-06",
+            "p04-07"
+          ]
+        },
+        {
+          "n": "05",
+          "phase": "Expose",
+          "title": "Never worn. Already wasted.",
+          "format": "Carousel · 4 slides",
+          "cta": "Question the cycle.",
+          "cover": "p05-01",
+          "slides": [
+            "p05-01",
+            "p05-02",
+            "p05-03",
+            "p05-04"
+          ]
+        },
+        {
+          "n": "06",
+          "phase": "Expose",
+          "title": "Worn seven times. Posted once.",
+          "format": "Reel · 15 seconds",
+          "cta": "Would you wear the same outfit again after posting it?",
+          "cover": "p06-05",
+          "slides": [
+            "p06-01",
+            "p06-02",
+            "p06-03",
+            "p06-04",
+            "p06-05"
+          ]
+        },
+        {
+          "n": "07",
+          "phase": "Repair",
+          "title": "Nine months more.",
+          "format": "Carousel · 5 slides",
+          "cta": "Buy for use, not for novelty.",
+          "cover": "p07-01",
+          "slides": [
+            "p07-01",
+            "p07-02",
+            "p07-03",
+            "p07-04",
+            "p07-05"
+          ]
+        },
+        {
+          "n": "08",
+          "phase": "Repair",
+          "title": "Repair is resistance.",
+          "format": "Carousel · 6 slides",
+          "cta": "Save this repair guide.",
+          "cover": "p08-01",
+          "slides": [
+            "p08-01",
+            "p08-02",
+            "p08-03",
+            "p08-04",
+            "p08-05",
+            "p08-06"
+          ]
+        },
+        {
+          "n": "09",
+          "phase": "Repair",
+          "title": "The next decision is yours.",
+          "format": "Carousel · 5 slides",
+          "cta": "Discover the campaign — link in bio.",
+          "cover": "p09-01",
+          "slides": [
+            "p09-01",
+            "p09-02",
+            "p09-03",
+            "p09-04",
+            "p09-05"
+          ]
+        }
+      ],
+      "stories": [
+        "st-01",
+        "st-02",
+        "st-03",
+        "st-04",
+        "st-05",
+        "st-06",
+        "st-07",
+        "st-08"
+      ],
+      "note": "Campaign artwork for Instagram. Interaction stickers in the stories show where Instagram's own Poll, Question and Link stickers go."
+    }
+  },
+  "book": {
+    "title": "A garment, taken apart.",
+    "second": [
+      "A book you don't just read.",
+      "A truth you uncover."
+    ],
+    "intro": [
+      "The BEHIND THE SEAMS editorial book transforms research into a physical investigation.",
+      "Inspired by the construction and deconstruction of garments, it uses material, typography, photography and interactive mechanisms to expose what conventional fashion imagery leaves unseen.",
+      "The publication invites readers to examine, unfold, pull, rotate, reveal and reconstruct."
+    ],
+    "cover": "cover",
+    "chapters": [
+      {
+        "n": "01",
+        "name": "The Surface",
+        "sub": "What the picture wants you to see.",
+        "spread": "p012-013"
+      },
+      {
+        "n": "02",
+        "name": "The Rise",
+        "sub": "How new became normal.",
+        "spread": "p026-027"
+      },
+      {
+        "n": "03",
+        "name": "The Inside",
+        "sub": "Every layer has a cost.",
+        "spread": "p040-041"
+      },
+      {
+        "n": "04",
+        "name": "The Illusion",
+        "sub": "Why buying feels harmless.",
+        "spread": "p062-063"
+      },
+      {
+        "n": "05",
+        "name": "The Future",
+        "sub": "What can be fixed.",
+        "spread": "p076-077"
+      },
+      {
+        "n": "06",
+        "name": "The Resistance",
+        "sub": "Keep it. Mend it. Pass it on.",
+        "spread": "p088-089"
+      }
+    ],
+    "features": [
+      {
+        "verb": "Lift",
+        "text": "A sheet of tracing paper lies over the opening spread. Lift it to see the image underneath.",
+        "pages": "2–3",
+        "closed": "p002-003",
+        "open": "p002-003-open"
+      },
+      {
+        "verb": "Unfold",
+        "text": "A double-door gatefold opens onto the spread behind it.",
+        "pages": "4–5",
+        "closed": "p004-005",
+        "open": "p004-005-open"
+      },
+      {
+        "verb": "Pull",
+        "text": "A strip pulls down one wear at a time, from the historical seven-wear estimate.",
+        "pages": "16–17",
+        "closed": "p016-017",
+        "open": "p016-017-open"
+      },
+      {
+        "verb": "Open",
+        "text": "A familiar 199K price tag opens into the receipt it leaves out.",
+        "pages": "20–21",
+        "closed": "p020-021",
+        "open": "p020-021-open"
+      },
+      {
+        "verb": "Trace",
+        "text": "An extendable strip follows the garment through its production journey.",
+        "pages": "22–23",
+        "closed": "p022-023",
+        "open": "p022-023-open"
+      },
+      {
+        "verb": "Layer",
+        "text": "Layered pages take one garment apart, one cost at a time.",
+        "pages": "42–43",
+        "closed": "p042-043",
+        "open": "p042-043-open"
+      },
+      {
+        "verb": "Reveal",
+        "text": "A phone screen lifts away from the image it was showing.",
+        "pages": "66–67",
+        "closed": "p066-067",
+        "open": "p066-067-open"
+      },
+      {
+        "verb": "Rotate",
+        "text": "A rotating wheel shows the cost of one 199K shirt per wear as the number of wears rises.",
+        "pages": "90–91",
+        "closed": "p090-091",
+        "open": "p090-091-open"
+      },
+      {
+        "verb": "Swap",
+        "text": "RE:WEAR: drop, check, tag and swap a garment instead of buying a new one.",
+        "pages": "92–93",
+        "closed": "p092-093",
+        "open": "p092-093-open"
+      },
+      {
+        "verb": "Keep",
+        "text": "A hang tag waits in a pocket, ready to tie to a garment you will keep.",
+        "pages": "94–95",
+        "closed": "p094-095",
+        "open": "p094-095-open"
+      }
+    ],
+    "archive": [
+      "p006-007",
+      "p010-011",
+      "p014-015",
+      "p024-025",
+      "p028-029",
+      "p034-035",
+      "p044-045",
+      "p050-051",
+      "p054-055",
+      "p060-061",
+      "p070-071",
+      "p096-097"
+    ],
+    "draft": "Digital layout renders of the final 100-page layout. Not photographs of a printed book.",
+    "physical": "Photographs of the printed book and its packaging will appear here once they are made."
+  },
+  "resistance": {
+    "title": "The next move is yours.",
+    "statement": [
+      "Keep it.",
+      "Mend it.",
+      "Pass it on."
+    ],
+    "body": [
+      "Understanding fashion's hidden systems is only the beginning.",
+      "The next life of a garment can begin with a decision to keep it, repair it or share it.",
+      "Change does not always require purchasing a new product."
+    ],
+    "actions": [
+      {
+        "n": "01",
+        "tag": "Rewear",
+        "title": "Wear it again.",
+        "body": [
+          "An outfit does not lose its usefulness after being photographed.",
+          "Rediscover the clothes you own. Restyle them, combine them differently and give them more opportunities to be worn."
+        ]
+      },
+      {
+        "n": "02",
+        "tag": "Repair",
+        "title": "No more loose ends.",
+        "body": [
+          "A missing button or broken seam does not necessarily mean that a garment has reached the end of its life.",
+          "Repair can preserve usefulness, personal history and material value."
+        ]
+      },
+      {
+        "n": "03",
+        "tag": "Rethink",
+        "title": "Pause before you purchase.",
+        "body": [
+          "A more intentional decision begins with understanding what you need, what you already own and what alternatives are available."
+        ],
+        "link": {
+          "label": "The 48-hour rule",
+          "href": "investigation.html#fortyeight"
+        }
+      },
+      {
+        "n": "04",
+        "tag": "Swap",
+        "title": "Same shirt. Next life.",
+        "body": [
+          "One person's forgotten garment can become another person's favourite."
+        ],
+        "link": {
+          "label": "RE:WEAR",
+          "href": "rewear.html"
+        }
+      }
+    ],
+    "stitches": [
+      {
+        "name": "Running stitch",
+        "use": "Quick seams and tacking."
+      },
+      {
+        "name": "Backstitch",
+        "use": "A strong seam by hand."
+      },
+      {
+        "name": "Whip stitch",
+        "use": "Closing an open edge or hem."
+      },
+      {
+        "name": "Cross stitch",
+        "use": "Visible mending over thin fabric."
+      },
+      {
+        "name": "Button replacement",
+        "use": "Four holes, a shank and a knot."
+      }
+    ],
+    "stitchesNote": "Simplified diagrams drawn for the prototype. Replace with the supplied repair instructions when ready.",
+    "examine": [
+      {
+        "n": "01",
+        "name": "Neck label",
+        "q": "Can you read and understand it?",
+        "x": 50,
+        "y": 14
+      },
+      {
+        "n": "02",
+        "name": "Side seam",
+        "q": "Is the stitching intact?",
+        "x": 80,
+        "y": 64
+      },
+      {
+        "n": "03",
+        "name": "Underarm",
+        "q": "Has the fabric become thin?",
+        "x": 24,
+        "y": 40
+      },
+      {
+        "n": "04",
+        "name": "Hem",
+        "q": "Is it straight, secure or twisted?",
+        "x": 52,
+        "y": 90
+      },
+      {
+        "n": "05",
+        "name": "Surface",
+        "q": "Are there signs of pilling or wear?",
+        "x": 56,
+        "y": 56
+      }
+    ],
+    "closing": [
+      "You do not need a perfect wardrobe.",
+      "You need one garment and a reason to keep it."
+    ]
+  },
+  "rewear": {
+    "name": "RE:WEAR",
+    "title": [
+      "New to you.",
+      "Not new to Earth."
+    ],
+    "tagline": "Give clothes another life.",
+    "intro": [
+      "RE:WEAR is the participatory activation of BEHIND THE SEAMS.",
+      "It creates an opportunity to exchange garments, preserve their stories and rediscover fashion through clothing that already exists.",
+      "It connects the campaign's investigation with a practical action."
+    ],
+    "status": "Proposed campaign activation",
+    "steps": [
+      {
+        "n": "01",
+        "name": "Drop",
+        "text": "Bring up to three clean, wearable garments that you no longer need, subject to the confirmed event rules."
+      },
+      {
+        "n": "02",
+        "name": "Check",
+        "text": "Inspect the garment's condition. Check the seams, zips, stains and signs of damage. Small repairable faults may be directed to a mending area if this service is available."
+      },
+      {
+        "n": "03",
+        "name": "Tag",
+        "text": "Record the garment's story. Where did it come from? How long did you keep it? Why are you passing it on?"
+      },
+      {
+        "n": "04",
+        "name": "Swap",
+        "text": "One eligible garment in. One token out. One token. One garment."
+      },
+      {
+        "n": "05",
+        "name": "Wear",
+        "text": "Continue the garment's story. Wear it, care for it and pass it on when appropriate."
+      }
+    ],
+    "tag": {
+      "title": [
+        "Every garment has a past.",
+        "Give it a future."
+      ],
+      "fields": [
+        "Previous life",
+        "Favourite memory",
+        "Repair note",
+        "Next life"
+      ]
+    },
+    "event": {
+      "name": "RE:WEAR — Clothes Swap Activation",
+      "date": "To be confirmed",
+      "location": "To be confirmed",
+      "registration": "To be confirmed",
+      "confirmed": false
+    },
+    "cta": {
+      "label": "Explore the activation",
+      "href": "#journey"
+    },
+    "ctaConfirmed": {
+      "label": "Join the swap",
+      "href": "#event"
+    },
+    "spreads": [
+      "p092-093",
+      "p092-093-open"
+    ],
+    "closing": [
+      "Swapping will not repair the entire fashion industry.",
+      "It can remove one reason to order another garment.",
+      "Your choice matters, and it should not have to carry everything."
+    ]
+  },
+  "about": {
+    "title": "Behind the project.",
+    "body": [
+      "BEHIND THE SEAMS is an independent graphic design graduation project examining how visual communication can expose the hidden systems behind fast fashion.",
+      "Through original photography, conceptual campaign imagery, experimental editorial design and interactive experiences, the project challenges the distance between what we wear and what it takes to create it.",
+      "It uses the language of fashion to investigate fashion itself."
+    ],
+    "objectives": [
+      "Reveal the hidden human and environmental costs of fast fashion.",
+      "Examine the psychological influences behind consumption.",
+      "Translate complex information into accessible visual storytelling.",
+      "Encourage garment awareness, longevity and repair.",
+      "Connect physical and digital campaign experiences.",
+      "Encourage individual action without overlooking systemic responsibility."
+    ],
+    "credits": [
+      [
+        "Creative Direction",
+        null
+      ],
+      [
+        "Graphic Design",
+        null
+      ],
+      [
+        "Editorial Design",
+        null
+      ],
+      [
+        "Photography",
+        null
+      ],
+      [
+        "Models",
+        null
+      ],
+      [
+        "Additional Production",
+        null
+      ],
+      [
+        "University",
+        null
+      ],
+      [
+        "Contact",
+        null
+      ]
+    ]
+  },
+  "footer": {
+    "title": "The seam does not end here.",
+    "copy": [
+      "Every garment has a past.",
+      "What happens next becomes part of its story too."
+    ]
+  }
+}

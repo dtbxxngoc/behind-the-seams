@@ -1,0 +1,43 @@
+{
+  "note": "Figures come from the Evidence Register in the book. Page numbers refer to Fashionopolis unless stated. Historical figures are marked with their year and must not be read as current facts.",
+  "evidence": {
+    "speed": { "claim": "About six months for conventional production; about five to six weeks at Zara.", "source": "Thomas (2019), pp. 34–35", "period": "2001 comparison", "limit": "Historical. Not today's timescale for every product.", "status": "register" },
+    "water": { "claim": "Up to 2,700 litres to grow the cotton for one T-shirt.", "source": "Thomas (2019), p. 7, citing WWF", "period": "Estimate published 2019", "limit": "Cotton growing only. Varies by farm and region.", "status": "register" },
+    "denim": { "claim": "Washhouses near Ho Chi Minh City finished about 400 pairs a day; the industry employed about 2.5 million workers in Vietnam.", "source": "Thomas (2019), pp. 75–77", "period": "Observed 2018", "limit": "Conditions vary between factories.", "status": "register" },
+    "fibres": { "claim": "Up to 40% of microfibres released in washing can reach rivers and seas.", "source": "Thomas (2019), p. 7, citing UC Santa Barbara", "period": "2016 study", "limit": "Synthetic fibres; not all microfibres are plastic.", "status": "register" },
+    "rana": { "claim": "1,134 people died and about 2,500 were injured when Rana Plaza collapsed.", "source": "Thomas (2019), p. 58", "period": "24 April 2013", "limit": "Historical event.", "status": "register" },
+    "wage": { "claim": "Fewer than 2% of garment workers earn a living wage.", "source": "Thomas (2019), p. 6", "period": "Global estimate, published 2019", "limit": "Global estimate; varies by country.", "status": "register" },
+    "dissonance": { "claim": "Cognitive dissonance: tension between beliefs and actions.", "source": "Festinger, L. (1957)", "period": "Theory, 1957", "limit": "A concept, not a judgement of a person.", "status": "register" },
+    "process": { "claim": "A second washhouse used lasers, ozone and reused water; the floor was dry.", "source": "Thomas (2019), pp. 78–79", "period": "Observed 2018", "limit": "One site; fewer jobs, reported as safer.", "status": "register" },
+    "materials": { "claim": "Material alternatives and their limits.", "source": "Thomas (2019), pp. 78–80, 184–194; Business of Fashion; FashionUnited (2023)", "period": "2019–2023", "limit": "Summaries written for this website. Check wording against the book before publishing.", "status": "review" },
+    "dpp": { "claim": "Digital Product Passports for textiles.", "source": "Regulation (EU) 2024/1781", "period": "2024", "limit": "A legal framework; requirements are phased in.", "status": "register" },
+    "loop": { "claim": "Dopamine is associated with learning, motivation and reward anticipation.", "source": "Not in the register yet", "period": "", "limit": "Needs a source before publishing.", "status": "review" }
+  },
+  "register": [
+    ["10", "100 billion made, 20% unsold", "Thomas, p. 7", "Estimate, 2019"],
+    ["11", "80 billion acquired; 68 each, USA", "Thomas, p. 3", "2018–2019"],
+    ["14", "Seven wears", "Thomas, Introduction", "Average, origin unclear"],
+    ["15", "One third buy every two weeks", "Thomas, p. 36", "Kurt Salmon survey"],
+    ["13, 30", "Up to 2,700 litres", "Thomas, p. 7, citing WWF", "Growing cotton only"],
+    ["20", "5–6 weeks; 4 and 17 visits", "Thomas, pp. 34–35", "Zara, 2001 and later"],
+    ["25", "Under 2% earn a living wage", "Thomas, p. 6", "Global estimate"],
+    ["31", "Nearly 20% of water pollution", "Thomas, p. 6, citing World Bank", "Industrial only"],
+    ["32", "300 million jeans, Xintang", "Thomas, p. 77", "Before 2019"],
+    ["35", "400 pairs a day; 2.5 million workers", "Thomas, pp. 75–77", "Vietnam, 2018"],
+    ["36", "Up to 40% of fibres reach water", "Thomas, p. 7", "UCSB, 2016"],
+    ["39", "1,134 dead, about 2,500 injured", "Thomas, p. 58", "Rana Plaza, 2013"],
+    ["40", "97,000 faults; 900 closed; $1.2 bn", "Thomas, p. 61", "Bangladesh, to 2018"],
+    ["42", "$38, then $95 a month", "Thomas, p. 58", "2013 and 2019"],
+    ["50", "200 million #ootd posts", "Thomas, p. 244", "Late 2018"],
+    ["64", "1% becomes clothing again", "Thomas, p. 189", "Quoted in 2017"],
+    ["70", "20–30% lower footprint", "Fixing Fashion (2019)", "UK clothing"]
+  ],
+  "references": [
+    "Festinger, L. (1957) A Theory of Cognitive Dissonance. Stanford University Press.",
+    "Liberman, N. and Trope, Y. (2008) The psychology of transcending the here and now. Science, 322, 1201–1205.",
+    "Regulation (EU) 2024/1781 of the European Parliament and of the Council.",
+    "Thomas, D. (2019) Fashionopolis: The Price of Fast Fashion and the Future of Clothes. New York: Penguin Press.",
+    "UK Parliament, Environmental Audit Committee (2019) Fixing Fashion: Clothing Consumption and Sustainability."
+  ],
+  "artwork": "All photography, photomanipulation, posters, book layouts and graphic elements are original work for BEHIND THE SEAMS. Campaign images are staged and conceptual. They are not documentary evidence."
+}

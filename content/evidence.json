@@ -1,0 +1,481 @@
+{
+  "book": "Dana Thomas, Fashionopolis: The Price of Fast Fashion and the Future of Clothes (Penguin Press, 2019)",
+  "pagination": "1-based file pages of the supplied 342-page PDF. Historical estimates, not current data.",
+  "chapters": [
+    {
+      "chapter": "The Surface",
+      "vi": "Bề mặt",
+      "title": [
+        "What never sells?",
+        "Bao nhiêu món còn trên kệ?"
+      ],
+      "facts": [
+        {
+          "value": [
+            "20%",
+            "20%"
+          ],
+          "label": [
+            "of clothes went unsold",
+            "quần áo không bán được"
+          ],
+          "body": [
+            "Thomas reports that over 100 billion garments were made each year. One in five found no buyer.",
+            "Theo Thomas, mỗi năm có hơn 100 tỷ món quần áo được sản xuất. Cứ năm món thì một món không có người mua."
+          ],
+          "context": [
+            "Global estimate",
+            "Ước tính toàn cầu"
+          ],
+          "pdf_pages": [
+            17
+          ],
+          "note_page": 291,
+          "source": "Alexandra Schwartz, The New Yorker (2018)"
+        },
+        {
+          "value": [
+            "80 billion",
+            "80 tỷ"
+          ],
+          "label": [
+            "garments acquired each year",
+            "món được mua mỗi năm"
+          ],
+          "body": [
+            "A separate estimate of global purchases. Its source and time frame differ from the production figure above.",
+            "Ước tính riêng về lượng mua toàn cầu. Nguồn và thời điểm khác với số liệu sản xuất phía trên."
+          ],
+          "context": [
+            "Worldwide",
+            "Toàn cầu"
+          ],
+          "pdf_pages": [
+            13
+          ],
+          "note_page": 289,
+          "source": "Andrew Morgan, The True Cost (2015)"
+        },
+        {
+          "value": [
+            "68",
+            "68"
+          ],
+          "label": [
+            "garments per shopper",
+            "món mỗi người mua"
+          ],
+          "body": [
+            "The annual average Thomas cites in her discussion of US shopping habits in 2018.",
+            "Mức mua trung bình năm 2018 trong phần tác giả bàn về thói quen mua sắm tại Mỹ."
+          ],
+          "context": [
+            "US · 2018",
+            "Mỹ · 2018"
+          ],
+          "pdf_pages": [
+            13
+          ],
+          "note_page": 289,
+          "source": "Alexandra Schwartz, The New Yorker (2018)"
+        }
+      ]
+    },
+    {
+      "chapter": "The Rise",
+      "vi": "Tăng tốc",
+      "title": [
+        "How fast is new?",
+        "Từ bản vẽ đến cửa hàng"
+      ],
+      "facts": [
+        {
+          "value": [
+            "5–6",
+            "5–6"
+          ],
+          "label": [
+            "weeks from sketch to shop",
+            "tuần từ bản vẽ đến kệ hàng"
+          ],
+          "body": [
+            "In 2001 Zara could bring a design to stores in five to six weeks. Thomas puts the traditional cycle at six months.",
+            "Năm 2001, Zara có thể đưa một thiết kế ra cửa hàng sau 5–6 tuần. Chu kỳ truyền thống mà Thomas mô tả kéo dài sáu tháng."
+          ],
+          "context": [
+            "Zara · 2001",
+            "Zara · 2001"
+          ],
+          "pdf_pages": [
+            44
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "56.2% → 2.5%",
+            "56,2% → 2,5%"
+          ],
+          "label": [
+            "made in the US",
+            "sản xuất tại Mỹ"
+          ],
+          "body": [
+            "The share of clothing bought in the US that was also made there fell from 56.2% in 1991 to 2.5% in 2012.",
+            "Trong số quần áo mua tại Mỹ, tỷ lệ sản xuất trong nước giảm từ 56,2% năm 1991 xuống còn 2,5% năm 2012."
+          ],
+          "context": [
+            "US · 1991–2012",
+            "Mỹ · 1991–2012"
+          ],
+          "pdf_pages": [
+            15
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "2.5 million",
+            "2,5 triệu"
+          ],
+          "label": [
+            "textile and garment workers",
+            "lao động dệt may"
+          ],
+          "body": [
+            "Around 6,000 companies employed these workers in Vietnam in 2018. The sector accounted for about 16% of national exports.",
+            "Năm 2018, khoảng 6.000 doanh nghiệp dệt may tại Việt Nam sử dụng số lao động này. Ngành chiếm khoảng 16% kim ngạch xuất khẩu."
+          ],
+          "context": [
+            "Vietnam · 2018",
+            "Việt Nam · 2018"
+          ],
+          "pdf_pages": [
+            89
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        }
+      ]
+    },
+    {
+      "chapter": "The Inside",
+      "vi": "Bên trong",
+      "title": [
+        "Water in the seams",
+        "Nước trong từng đường may"
+      ],
+      "facts": [
+        {
+          "value": [
+            "70 L",
+            "70 L"
+          ],
+          "label": [
+            "to finish one pair of jeans",
+            "để hoàn thiện một chiếc quần jeans"
+          ],
+          "body": [
+            "Traditional denim finishing alone averaged 70 litres of water and 150 grams of chemicals per pair. Growing the cotton comes earlier.",
+            "Riêng khâu hoàn thiện truyền thống dùng trung bình 70 lít nước và 150 g hóa chất mỗi chiếc. Lượng nước trồng bông nằm ngoài con số này."
+          ],
+          "context": [
+            "Traditional finishing",
+            "Hoàn thiện truyền thống"
+          ],
+          "pdf_pages": [
+            162
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "≤ 2,700 L",
+            "≤ 2.700 L"
+          ],
+          "label": [
+            "to grow the cotton for one T-shirt",
+            "để trồng bông cho một áo thun"
+          ],
+          "body": [
+            "WWF’s upper estimate covers cotton cultivation. The figure does not measure dyeing, sewing or home washing.",
+            "Ước tính tối đa của WWF chỉ tính khâu trồng bông. Các công đoạn nhuộm, may và giặt tại nhà nằm ngoài phạm vi này."
+          ],
+          "context": [
+            "Cotton · WWF",
+            "Bông · WWF"
+          ],
+          "pdf_pages": [
+            17
+          ],
+          "note_page": 291,
+          "source": "WWF, The Impact of a Cotton T-Shirt (2013)"
+        },
+        {
+          "value": [
+            "20 L → 5 L",
+            "20 L → 5 L"
+          ],
+          "label": [
+            "per kilogram of jeans washed",
+            "cho mỗi kg jeans được giặt"
+          ],
+          "body": [
+            "At a Vietnamese washhouse, Thomas saw older machines using four times as much water per kilogram as other machines on site.",
+            "Tại một xưởng giặt ở Việt Nam, Thomas ghi nhận máy đời cũ dùng lượng nước gấp bốn lần một số máy khác tại cùng xưởng."
+          ],
+          "context": [
+            "Vietnam · one washhouse",
+            "Việt Nam · một xưởng giặt"
+          ],
+          "pdf_pages": [
+            90
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        }
+      ]
+    },
+    {
+      "chapter": "The Illusion",
+      "vi": "Ảo tưởng",
+      "title": [
+        "Which price wins?",
+        "Bạn chọn mức giá nào?"
+      ],
+      "facts": [
+        {
+          "value": [
+            "67%",
+            "67%"
+          ],
+          "label": [
+            "chose the cheaper pair",
+            "chọn chiếc quần rẻ hơn"
+          ],
+          "body": [
+            "In a 2016 poll, respondents chose between trousers made overseas for $50 and a US-made pair for $85. This measures a stated preference.",
+            "Khảo sát năm 2016 cho người trả lời chọn quần sản xuất ở nước ngoài giá 50 USD hoặc quần sản xuất tại Mỹ giá 85 USD. Đây là lựa chọn giả định."
+          ],
+          "context": [
+            "Consumer poll · 2016",
+            "Khảo sát · 2016"
+          ],
+          "pdf_pages": [
+            16
+          ],
+          "note_page": 290,
+          "source": "Diana Verde Nieto, Luxury Society (2017)"
+        },
+        {
+          "value": [
+            "$38",
+            "$38"
+          ],
+          "label": [
+            "a month at the minimum wage",
+            "lương tối thiểu mỗi tháng"
+          ],
+          "body": [
+            "At the time of the Rana Plaza collapse, Thomas puts this at roughly a third of a living wage in Bangladesh, using the exchange rate then.",
+            "Vào thời điểm vụ sập Rana Plaza, theo Thomas, mức này bằng khoảng một phần ba lương đủ sống tại Bangladesh theo tỷ giá lúc đó."
+          ],
+          "context": [
+            "Bangladesh · 2013",
+            "Bangladesh · 2013"
+          ],
+          "pdf_pages": [
+            70
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "1,134",
+            "1.134"
+          ],
+          "label": [
+            "people lost their lives",
+            "người thiệt mạng"
+          ],
+          "body": [
+            "The Rana Plaza collapse also injured 2,500 people, according to Thomas. The building housed five garment manufacturers.",
+            "Theo Thomas, vụ sập Rana Plaza còn khiến 2.500 người bị thương. Trong tòa nhà có năm cơ sở sản xuất hàng may mặc."
+          ],
+          "context": [
+            "Rana Plaza · 2013",
+            "Rana Plaza · 2013"
+          ],
+          "pdf_pages": [
+            69,
+            71
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        }
+      ]
+    },
+    {
+      "chapter": "The Future",
+      "vi": "Tương lai",
+      "title": [
+        "Where does it go?",
+        "Quần áo đi về đâu?"
+      ],
+      "facts": [
+        {
+          "value": [
+            "87%",
+            "87%"
+          ],
+          "label": [
+            "landfilled or burned",
+            "bị chôn lấp hoặc đốt"
+          ],
+          "body": [
+            "Ellen MacArthur described the fate of clothing by weight. In the same account, just 1% was recycled. The figures describe two routes, not the entire breakdown.",
+            "Ellen MacArthur mô tả vòng đời quần áo theo khối lượng. Trong cùng thống kê, chỉ 1% được tái chế. Hai tỷ lệ này chỉ thể hiện hai hướng xử lý."
+          ],
+          "context": [
+            "Global material flows",
+            "Dòng vật liệu toàn cầu"
+          ],
+          "pdf_pages": [
+            208
+          ],
+          "note_page": null,
+          "source": "Ellen MacArthur, Copenhagen, as reported by Thomas"
+        },
+        {
+          "value": [
+            "40%",
+            "40%"
+          ],
+          "label": [
+            "of Aquafil’s production",
+            "sản lượng của Aquafil"
+          ],
+          "body": [
+            "In 2018, regenerated nylon sold as ECONYL accounted for this share of one manufacturer’s output.",
+            "Năm 2018, nylon tái sinh mang tên ECONYL chiếm tỷ lệ này trong sản lượng của riêng nhà sản xuất Aquafil."
+          ],
+          "context": [
+            "Aquafil · 2018",
+            "Aquafil · 2018"
+          ],
+          "pdf_pages": [
+            223
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "≤ 71%",
+            "≤ 71%"
+          ],
+          "label": [
+            "less water in denim finishing",
+            "lượng nước có thể giảm khi hoàn thiện jeans"
+          ],
+          "body": [
+            "Thomas reports this potential reduction for Jeanologia under its most efficient conditions. Results depend on the process used.",
+            "Thomas dẫn mức giảm tối đa này khi hệ thống Jeanologia vận hành ở điều kiện hiệu quả nhất. Kết quả phụ thuộc quy trình cụ thể."
+          ],
+          "context": [
+            "Technology claim",
+            "Ước tính công nghệ"
+          ],
+          "pdf_pages": [
+            163
+          ],
+          "note_page": null,
+          "source": "Jeanologia, as reported by Thomas"
+        }
+      ]
+    },
+    {
+      "chapter": "The Resistance",
+      "vi": "Hành động",
+      "title": [
+        "A second life",
+        "Thêm một vòng đời"
+      ],
+      "facts": [
+        {
+          "value": [
+            "75%",
+            "75%"
+          ],
+          "label": [
+            "of returned pieces reconditioned",
+            "đồ thu hồi được phục hồi"
+          ],
+          "body": [
+            "Eileen Fisher’s Renew programme restored three garments in four. The remaining quarter went to workshops to be cut and remade.",
+            "Chương trình Renew của Eileen Fisher phục hồi ba trong mỗi bốn món nhận lại. Một phần tư còn lại được chuyển đến xưởng để cắt và may lại."
+          ],
+          "context": [
+            "Renew · Eileen Fisher",
+            "Renew · Eileen Fisher"
+          ],
+          "pdf_pages": [
+            224
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "800,000+",
+            "800.000+"
+          ],
+          "label": [
+            "garments taken back",
+            "món quần áo được thu hồi"
+          ],
+          "body": [
+            "Thomas reports this cumulative total for Eileen Fisher over the preceding decade. At the time, returns averaged 800 pieces a day.",
+            "Thomas ghi nhận tổng lượng thu hồi của Eileen Fisher trong mười năm trước thời điểm viết sách. Khi đó, trung bình mỗi ngày hãng nhận 800 món."
+          ],
+          "context": [
+            "Renew · ten years",
+            "Renew · mười năm"
+          ],
+          "pdf_pages": [
+            224
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        },
+        {
+          "value": [
+            "50,000",
+            "50.000"
+          ],
+          "label": [
+            "repairs a year",
+            "lượt sửa chữa mỗi năm"
+          ],
+          "body": [
+            "At Patagonia’s Reno workshop, 45 full-time technicians carried out these repairs through Worn Wear.",
+            "Tại xưởng ở Reno của Patagonia, 45 kỹ thuật viên toàn thời gian thực hiện số lượt sửa này qua chương trình Worn Wear."
+          ],
+          "context": [
+            "Worn Wear · Reno",
+            "Worn Wear · Reno"
+          ],
+          "pdf_pages": [
+            223
+          ],
+          "note_page": null,
+          "source": "Dana Thomas, Fashionopolis (2019)"
+        }
+      ]
+    }
+  ]
+}

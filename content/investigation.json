@@ -1,0 +1,565 @@
+{
+  "intro": {
+    "title": [
+      "Follow",
+      "the seam."
+    ],
+    "copy": "One garment. Six parts. A story that extends far beyond the wardrobe.",
+    "more": "Explore the systems behind fashion, from the image that makes us desire it to the people and resources that make it possible."
+  },
+  "parts": [
+    {
+      "id": "surface",
+      "n": "01",
+      "name": "The Surface",
+      "script": "Surface",
+      "piece": "tee",
+      "subtitle": "What the picture wants you to see.",
+      "intro": [
+        "Fast fashion begins with an attractive image.",
+        "The studio is clean. The garment is new. The price is accessible.",
+        "Everything outside that image becomes easy to forget."
+      ],
+      "opener": "p012-013",
+      "posters": [
+        "01",
+        "02",
+        "07",
+        "09"
+      ],
+      "stories": [
+        {
+          "n": "01",
+          "title": "Outside the Frame",
+          "lead": "Fashion photography communicates appearance while leaving much of the production process outside the frame.",
+          "body": [
+            "The garment appears complete, desirable and separate from the people and resources behind it.",
+            "Look beyond the cropped image."
+          ],
+          "questions": [
+            "Where was it made?",
+            "Who made it?",
+            "What is it made of?",
+            "What happens after we stop wearing it?"
+          ],
+          "module": "frame"
+        },
+        {
+          "n": "02",
+          "title": "The Hidden Receipt",
+          "head": "199K is only the first line.",
+          "lead": "The purchase price is only one part of a garment's story.",
+          "body": [
+            "Materials, labour, water, chemical processes, transport and disposal are rarely visible together on a retail price tag.",
+            "Some of these costs can be measured. Others remain unknown or undisclosed."
+          ],
+          "module": "receipt"
+        },
+        {
+          "n": "03",
+          "title": "The Disposable Wardrobe",
+          "head": "How much is enough?",
+          "lead": "A garment can become unwanted long before it becomes unusable.",
+          "body": [
+            "Physical obsolescence occurs when clothing no longer performs its function.",
+            "Perceived obsolescence occurs when clothing no longer feels desirable, even though it can still be worn."
+          ],
+          "ask": "How many times did you wear the last thing you bought?"
+        },
+        {
+          "n": "04",
+          "title": "Trace the Garment",
+          "head": "The journey does not begin in the store.",
+          "lead": "Field → Spin → Dye → Cut → Sew → Ship → Sell → Wear.",
+          "body": [
+            "Each stage connects materials, people and decisions.",
+            "The country printed on a label cannot necessarily explain the entire journey."
+          ],
+          "module": "trace"
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "n": "02",
+      "name": "The Rise",
+      "script": "Rise",
+      "piece": "sleeve",
+      "subtitle": "How new became normal.",
+      "intro": [
+        "Speed is not simply a characteristic of fast fashion.",
+        "It is one of the principles around which the system is organised.",
+        "Collections change. Consumers return. The cycle begins again."
+      ],
+      "opener": "p026-027",
+      "posters": [
+        "03",
+        "06",
+        "11",
+        "14"
+      ],
+      "stories": [
+        {
+          "n": "01",
+          "title": "The Speed of Fashion",
+          "head": "Six months. Then five weeks.",
+          "lead": "In a historical comparison from 2001, conventional fashion production took approximately six months to reach stores, while Zara could achieve a turnaround of around five to six weeks.",
+          "body": [
+            "Shorter production cycles can reduce certain inventory risks, but frequent new arrivals can also encourage more frequent purchasing."
+          ],
+          "module": "speed",
+          "evidence": "speed"
+        },
+        {
+          "n": "02",
+          "title": "The Feedback Machine",
+          "head": "Observe. Test. Measure. Repeat.",
+          "lead": "Retail information travels back through the supply chain.",
+          "body": [
+            "Successful products are reordered. Less successful products are replaced.",
+            "For the consumer, constant change creates another reason to return."
+          ]
+        },
+        {
+          "n": "03",
+          "title": "Made in How Many Places?",
+          "lead": "A garment may pass through several countries and suppliers before it reaches the store.",
+          "body": [
+            "The fabric, dyeing, cutting, sewing and finishing do not necessarily occur in the same place.",
+            "Understanding the complete chain requires more information than a single label."
+          ]
+        },
+        {
+          "n": "04",
+          "title": "Pressure Travels Downwards",
+          "lead": "When prices are pushed down and deadlines become shorter, pressure moves through the supply chain.",
+          "body": [
+            "People with less bargaining power may have fewer opportunities to resist it."
+          ],
+          "ladder": [
+            "The brand.",
+            "The supplier.",
+            "The subcontractor.",
+            "The worker."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "n": "03",
+      "name": "The Inside",
+      "script": "Inside",
+      "piece": "back",
+      "subtitle": "Every layer has a cost.",
+      "intro": [
+        "A seam has two sides.",
+        "One is visible.",
+        "The other holds everything together.",
+        "Look inside the garment."
+      ],
+      "opener": "p040-041",
+      "posters": [
+        "04",
+        "05",
+        "07",
+        "08",
+        "09",
+        "11",
+        "13",
+        "16"
+      ],
+      "stories": [
+        {
+          "n": "01",
+          "title": "Water You Never See",
+          "head": "Before it is blue, it is water.",
+          "lead": "Cotton cultivation and textile processing require water.",
+          "body": [
+            "One historical estimate suggests that growing enough cotton for a T-shirt can require up to 2,700 litres.",
+            "Actual impacts vary according to farming practices, geographical conditions and water availability."
+          ],
+          "stat": {
+            "value": "2,700",
+            "unit": "litres",
+            "label": "Up to, for the cotton in one T-shirt. Historical estimate.",
+            "evidence": "water"
+          }
+        },
+        {
+          "n": "02",
+          "title": "The Making of Denim",
+          "lead": "The worn appearance of new denim can be created through industrial dyeing and finishing processes.",
+          "body": [
+            "These processes may involve water, energy, chemicals and labour.",
+            "The visible texture does not tell the whole story of the material."
+          ],
+          "evidence": "denim"
+        },
+        {
+          "n": "03",
+          "title": "Every Wash Takes Something",
+          "lead": "Clothing can release microscopic fibres during washing.",
+          "body": [
+            "Synthetic microfibres contribute to plastic pollution, while chemical impacts depend on the properties, management and disposal of the substances used.",
+            "The garment's environmental story continues after it leaves the factory."
+          ],
+          "evidence": "fibres"
+        },
+        {
+          "n": "04",
+          "title": "Human Cost",
+          "head": "Who is behind you?",
+          "lead": "Every garment is the result of human work.",
+          "body": [
+            "The Rana Plaza disaster in Bangladesh in 2013 exposed severe failures in garment-industry safety and accountability.",
+            "Worker protection depends on safe infrastructure, enforceable commitments, fair purchasing practices and the ability of workers to exercise their rights."
+          ],
+          "silent": "24 April 2013",
+          "evidence": "rana"
+        },
+        {
+          "n": "05",
+          "title": "What Is a Living Wage?",
+          "lead": "A minimum wage and a living wage are not necessarily the same.",
+          "body": [
+            "A living wage considers whether income can support basic living needs.",
+            "Understanding the human cost of fashion requires looking beyond the lowest legal or commercial price."
+          ],
+          "evidence": "wage"
+        },
+        {
+          "n": "06",
+          "title": "The Afterlife",
+          "head": "Trends leave. Clothes do not.",
+          "lead": "Discarded clothing may be resold, exported, repurposed, recycled or disposed of.",
+          "body": [
+            "Removing a garment from our wardrobe does not remove it from the world."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "illusion",
+      "n": "04",
+      "name": "The Illusion",
+      "script": "Illusion",
+      "piece": "front",
+      "subtitle": "Why buying feels harmless.",
+      "intro": [
+        "We do not always buy clothes because we need them.",
+        "Sometimes we buy a feeling, an image or the possibility of becoming someone different."
+      ],
+      "opener": "p062-063",
+      "posters": [
+        "08",
+        "10",
+        "12",
+        "14"
+      ],
+      "stories": [
+        {
+          "n": "01",
+          "title": "The Innocence Illusion",
+          "lead": "Fashion appears complete, desirable and separate from the consequences of its production.",
+          "body": [
+            "When those consequences remain outside the frame, purchasing can feel harmless.",
+            "The illusion is not necessarily created by one false statement.",
+            "It can be created by everything that is missing."
+          ]
+        },
+        {
+          "n": "02",
+          "title": "The Social Feed",
+          "head": "One post. Everything under it stays there.",
+          "lead": "Fashion becomes part of self-expression and social comparison.",
+          "body": [
+            "Constant exposure to new outfits can create the impression that repeating clothes means falling behind.",
+            "Your wardrobe should serve you, not the expectations of a feed."
+          ]
+        },
+        {
+          "n": "03",
+          "title": "The Anticipation Loop",
+          "head": "See → Want → Buy → Wait → Receive → Repeat.",
+          "lead": "The excitement of shopping can begin before a garment arrives.",
+          "body": [
+            "Dopamine is associated with learning, motivation and reward anticipation.",
+            "The loop is an illustrative behavioural model, not a medical diagnosis."
+          ],
+          "module": "loop"
+        },
+        {
+          "n": "04",
+          "title": "Both Can Be True",
+          "head": "I care about the environment. I also love a bargain.",
+          "lead": "Both statements can exist in the same person.",
+          "body": [
+            "Budget, sizing, availability and incomplete information influence consumer decisions.",
+            "Cognitive dissonance describes tension between beliefs and actions, rather than proving that someone is dishonest or morally defective."
+          ],
+          "evidence": "dissonance"
+        },
+        {
+          "n": "05",
+          "title": "Wait 48 Hours",
+          "head": "Ask again in two days.",
+          "lead": "Discounts and limited-time offers encourage quick decisions.",
+          "body": [
+            "Save the product. Close the app. Return to it in two days.",
+            "Give yourself time to distinguish a temporary desire from a lasting need."
+          ],
+          "module": "fortyeight"
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "n": "05",
+      "name": "The Future",
+      "script": "Future",
+      "piece": "skirt",
+      "subtitle": "What can be fixed.",
+      "intro": [
+        "The system was built through decisions.",
+        "Those decisions can be redesigned."
+      ],
+      "opener": "p076-077",
+      "posters": [
+        "07",
+        "13",
+        "15",
+        "16"
+      ],
+      "stories": [
+        {
+          "n": "01",
+          "title": "Same Fabric. Better Process.",
+          "lead": "Improved machinery, wastewater management, safer working conditions and responsible sourcing can change the way garments are produced.",
+          "body": [
+            "Innovation should be evaluated through its actual outcomes, not simply its novelty."
+          ],
+          "evidence": "process"
+        },
+        {
+          "n": "02",
+          "title": "Material Alternatives",
+          "lead": "Every alternative has potential and limits. None of them makes buying more harmless on its own.",
+          "materials": [
+            {
+              "name": "Naturally coloured cotton",
+              "plus": "Grown in shades that need less or no dyeing.",
+              "minus": "A small palette, and it is still cotton that needs water and land."
+            },
+            {
+              "name": "Recycled textile fibres",
+              "plus": "Keeps existing material in use.",
+              "minus": "Mixed fibres are hard to separate, and fibres often shorten each time."
+            },
+            {
+              "name": "Mycelium-based materials",
+              "plus": "A leather-like surface grown rather than raised.",
+              "minus": "Often bonded or coated, so not automatically biodegradable."
+            },
+            {
+              "name": "Reused denim",
+              "plus": "The water and dye were spent long ago.",
+              "minus": "Depends on someone collecting, sorting and cutting it."
+            },
+            {
+              "name": "Existing fabric offcuts",
+              "plus": "Turns factory waste into small parts.",
+              "minus": "Pieces are small and irregular, so design has to adapt."
+            }
+          ],
+          "evidence": "materials"
+        },
+        {
+          "n": "03",
+          "title": "Designed to Come Apart",
+          "lead": "Circular design considers a garment's next life before its first life has ended.",
+          "questions": [
+            "Can the garment be repaired?",
+            "Can its components be replaced?",
+            "Can its materials be recovered?"
+          ],
+          "body": []
+        },
+        {
+          "n": "04",
+          "title": "More Than a Label",
+          "lead": "A Digital Product Passport could connect a garment to information about its materials, production history, repair instructions and end-of-life options.",
+          "body": [
+            "A QR code alone cannot guarantee that the information is accurate.",
+            "Transparency requires evidence and accountability."
+          ],
+          "evidence": "dpp"
+        }
+      ]
+    },
+    {
+      "id": "resistance",
+      "n": "06",
+      "name": "The Resistance",
+      "script": "Resistance",
+      "piece": "trouser",
+      "subtitle": "Keep it. Mend it. Pass it on.",
+      "intro": [
+        "In a system built on replacement, keeping something useful can become an act of resistance.",
+        "You do not need a perfect wardrobe.",
+        "Begin with one garment."
+      ],
+      "opener": "p088-089",
+      "posters": [
+        "07",
+        "15"
+      ],
+      "stories": [
+        {
+          "n": "01",
+          "title": "Wear It More",
+          "lead": "Price is what you pay once.",
+          "body": [
+            "Cost per wear reveals how the purchase price changes in relation to actual use."
+          ],
+          "link": {
+            "label": "Open Cost per wear",
+            "href": "resistance.html#cost-per-wear"
+          }
+        },
+        {
+          "n": "02",
+          "title": "Mend It",
+          "lead": "A missing button, an open seam or a small tear does not necessarily mean that a garment must be replaced.",
+          "body": [
+            "Repair preserves material, usefulness and personal history."
+          ],
+          "link": {
+            "label": "See five simple repairs",
+            "href": "resistance.html#repair"
+          }
+        },
+        {
+          "n": "03",
+          "title": "Pass It On",
+          "lead": "A garment that no longer serves one person may be useful to another.",
+          "body": [],
+          "link": {
+            "label": "Discover RE:WEAR",
+            "href": "rewear.html"
+          }
+        },
+        {
+          "n": "04",
+          "title": "Shared Responsibility",
+          "lead": "Individual choices can contribute to change.",
+          "body": [
+            "They cannot replace the responsibility of brands, suppliers, policymakers and other institutions.",
+            "Consumers should not be expected to carry the entire system alone."
+          ]
+        }
+      ],
+      "cta": {
+        "label": "Give clothes another life",
+        "href": "rewear.html"
+      }
+    }
+  ],
+  "trace": [
+    {
+      "n": "01",
+      "name": "Field",
+      "text": "Raw materials are grown, collected or produced.",
+      "next": "The fibre leaves the field as bales.",
+      "placeholder": "Field photograph not supplied"
+    },
+    {
+      "n": "02",
+      "name": "Spin",
+      "text": "Fibres are processed into yarn.",
+      "next": "Yarn is woven or knitted into cloth.",
+      "img": "photography/photo-8876"
+    },
+    {
+      "n": "03",
+      "name": "Dye",
+      "text": "Colour and finishing processes transform the textile.",
+      "next": "Finished cloth is sent to be cut.",
+      "img": "poster-layers/poster-05-raw"
+    },
+    {
+      "n": "04",
+      "name": "Cut",
+      "text": "Fabric is divided into garment-pattern pieces.",
+      "next": "The pieces travel to the sewing line.",
+      "piece": "front"
+    },
+    {
+      "n": "05",
+      "name": "Sew",
+      "text": "Individual components are assembled into clothing.",
+      "next": "Finished garments are packed.",
+      "img": "photography/photo-8830"
+    },
+    {
+      "n": "06",
+      "name": "Ship",
+      "text": "Garments are transported through distribution systems.",
+      "next": "Stock arrives at warehouses and shops.",
+      "img": "photography/photo-8504"
+    },
+    {
+      "n": "07",
+      "name": "Sell",
+      "text": "The finished product enters the retail environment.",
+      "next": "Someone chooses it and takes it home.",
+      "img": "photography/photo-9072"
+    },
+    {
+      "n": "08",
+      "name": "Wear",
+      "text": "The garment enters the consumer's life.",
+      "next": "What happens next is part of its story too.",
+      "img": "photography/photo-9212"
+    }
+  ],
+  "loop": [
+    {
+      "name": "See",
+      "text": "A new look appears: in a feed, an ad, on someone you follow."
+    },
+    {
+      "name": "Want",
+      "text": "The image suggests a feeling, not just a garment."
+    },
+    {
+      "name": "Buy",
+      "text": "One tap. The decision is over before it is examined."
+    },
+    {
+      "name": "Wait",
+      "text": "Anticipation builds while the parcel travels."
+    },
+    {
+      "name": "Receive",
+      "text": "The arrival rarely matches the expectation for long."
+    },
+    {
+      "name": "Repeat",
+      "text": "The next image is already waiting."
+    }
+  ],
+  "fortyeight": {
+    "questions": [
+      "Where will I wear this, exactly?",
+      "Do I own something that already does this job?",
+      "Could I borrow it, swap for it or repair the old one?",
+      "What is it made of, and can I look after it?",
+      "Would I still want it if nobody saw it?"
+    ],
+    "closing": [
+      "This is not a test you can fail.",
+      "The aim is a better decision, not a perfect person."
+    ]
+  }
+}
