@@ -1,0 +1,54 @@
+/* BEHIND THE SEAMS — book typography for the web (29/12/2026).
+   Same system as the printed book: hand-cut display set in stepped lines, Redaction 50 for leads and labels,
+   Attribute Text for reading, one red per view, turquoise on dark. Loaded after pages.css, before vi.css. */
+@font-face { font-family: "Seam Serif"; src: url(../assets/typography/serif-redaction50-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Seam Serif"; src: url(../assets/typography/serif-redaction50-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --red: #b22229; --red-deep: #6e0f14;
+  --f-serif: "Seam Serif", Georgia, serif;
+  --col: calc((min(100vw, 1600px) - 2 * var(--pad) - 5 * var(--gap)) / 6);   /* one of six columns */
+  --step: calc((var(--col) + var(--gap)) * .5);                              /* headline step = half a column, as in the book */
+  --bl: 8px;                                                                 /* baseline unit */
+}
+body { line-height: 1.55; }
+
+/* labels: Redaction 50 Bold, tracked capitals, no brackets */
+.lbl { font-family: var(--f-serif); font-weight: 700; font-size: 10.5px; letter-spacing: .18em; line-height: 1.4; text-transform: uppercase; }
+.btn { font-family: var(--f-serif); font-weight: 700; letter-spacing: .14em; font-size: 11.5px; }
+
+/* display: stepped lines, no script inside headlines */
+.d { line-height: .9; letter-spacing: 0; }
+.d .ln { display: block; }
+.d .ln + .ln { margin-top: .06em; }
+.d .ln:nth-of-type(2) { margin-left: var(--step); }
+.d .ln:nth-of-type(3) { margin-left: calc(var(--step) * 2); }
+.d .ln:nth-of-type(4) { margin-left: calc(var(--step) * 3); }
+.d .ln--acc { color: var(--acc, var(--red)); }
+.is-dark .d .ln--acc, .d.is-dark .ln--acc { --acc: var(--tq); }
+.d .ln--big { font-size: 1.22em; }
+@media (max-width: 720px) { :root { --step: 18px; } }
+
+/* leads: Redaction 50 Regular, the book's "lead" voice */
+.big, .st__lead, .lead { font-family: var(--f-serif); font-weight: 400; font-size: clamp(19px, 1.6vw, 25px); line-height: 1.32; letter-spacing: 0; max-width: 34ch; }
+
+/* reading text: one comfortable measure, baseline-ish rhythm */
+main p { max-width: 62ch; }
+main p + p { margin-top: calc(var(--bl) * 1.5); }
+.note, small, figcaption { font-size: 12.5px; line-height: 1.5; }
+
+/* source lines, as at the foot of each book spread */
+.src, .source, [class$="__src"] { font-size: 11.5px; line-height: 1.45; opacity: .78; }
+
+/* Vietnamese: Redaction 50 has no Vietnamese marks, so labels and leads use the VN body face at the same sizes */
+:lang(vi) .lbl, :lang(vi) .btn { font-family: "Seam VN Body", system-ui, sans-serif; font-weight: 700; letter-spacing: .12em; }
+:lang(vi) .big, :lang(vi) .st__lead, :lang(vi) .lead { font-family: "Seam VN Body", system-ui, sans-serif; font-weight: 400; letter-spacing: -.005em; }
+
+/* hero: THE PRICE / IS NOT / THE COST. — stepped like book p98 */
+.hero__h .ln { display: block; }
+.hero__h .hero__l2 { font-size: 1em; margin: .02em 0 0 var(--step); }
+.hero__h .hero__l3 { margin: .02em 0 0 calc(var(--step) * 2); }
+.d .acc-d { font-style: normal; color: var(--acc, var(--red)); }
+.is-dark .acc-d { --acc: var(--tq); }
+.hero__h { font-size: clamp(54px, 7.2vw, 136px); }
+.hero__h .ln, .d .ln { white-space: nowrap; }
+@media (max-width: 720px) { .d .ln { white-space: normal; } }
