@@ -52,3 +52,16 @@ main p + p { margin-top: calc(var(--bl) * 1.5); }
 .hero__h { font-size: clamp(54px, 7.2vw, 136px); }
 .hero__h .ln, .d .ln { white-space: nowrap; }
 @media (max-width: 720px) { .d .ln { white-space: normal; } }
+
+/* poster collection V7: the wider series */
+.ser { padding: clamp(64px, 9vw, 140px) var(--pad); }
+.ser__hd { max-width: 900px; margin-bottom: 56px; }
+.ser__hd .d { font-size: clamp(40px, 6vw, 96px); margin: 14px 0 22px; }
+.ser__grp { margin-top: 56px; border-top: 1px solid currentColor; padding-top: 16px; }
+.ser__grp > p { max-width: 52ch; margin: 8px 0 22px; }
+.ser__g { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 18px; }
+.ser__g img { width: 100%; height: auto; display: block; }
+.ser__t { display: block; font-size: 12px; margin-top: 6px; }
+.ser__set { margin: 0 0 28px; }
+.ser__set img { width: 100%; height: auto; display: block; }
+.ser__set figcaption { margin-top: 8px; }
