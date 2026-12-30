@@ -103,7 +103,9 @@ function frame(root) {
     r = Math.max(0, Math.min(1, v)); root.style.setProperty('--r', r.toFixed(3));
     h.setAttribute('aria-valuenow', Math.round(r * 100)); h.setAttribute('aria-valuetext', r > .98 ? T('Whole picture', 'Toàn bộ khung hình') : `${Math.round(r * 100)}% ${T('uncropped', 'đã mở')}`);
     if (r > .9) { root.classList.add('is-full'); root.style.setProperty('--r', 1); }
+    const rs = $('[data-reset]', root); if (rs) rs.hidden = !root.classList.contains('is-full');
   };
+  $('[data-reset]', root)?.addEventListener('click', () => { root.classList.remove('is-full'); r = 0; root.style.setProperty('--r', 0); h.setAttribute('aria-valuenow', 0); h.setAttribute('aria-valuetext', T('Cropped', 'Đã cắt')); $('[data-reset]', root).hidden = true; h.focus(); });
   const fromY = (y) => { const b = view.getBoundingClientRect(); const top = b.top + b.height * .42; return (y - top) / (b.height * .58); };
   h.addEventListener('pointerdown', (e) => { drag = true; h.setPointerCapture(e.pointerId); });
   h.addEventListener('pointermove', (e) => { if (drag) set(fromY(e.clientY)); });
@@ -216,6 +218,8 @@ async function gallery(root) {
   let cur = 0;
   const show = (id, push = true) => {
     cur = posters.findIndex((p) => p.id === id); if (cur < 0) return;
+    const it = $(`#poster-${id}`) || items.find((x) => x.querySelector(`[data-open="${id}"]`));
+    if (it && it.classList.contains('is-off')) { items.forEach((x) => x.classList.remove('is-off')); $$('.gal__filters button', root).forEach((x) => x.setAttribute('aria-pressed', x.dataset.f === 'all')); }
     const p = posters[cur];
     const im = $('.pv__art img', dlg); im.src = `${BASE}assets/posters/poster-${p.id}.webp`; im.alt = `${T('Poster', 'Poster')} ${p.id}: ${p.title}. ${p.subject}`;
     $('.pv__no', dlg).textContent = `[ Poster ${p.id} / 16 ]`;
@@ -259,25 +263,19 @@ function social(root) {
 
 /* ---------------- ARCHIVE PILE: pick a spread up (V2 reference) */
 function archive(root) {
-  const items = $$('.arch__item', root), card = $('.arch__card', root), n = items.length;
-  const name = (img) => (img.alt || T('Spread', 'Trang đôi')).replace(/,? layout render/i, '');
-  const lay = (top) => {
+  const items = $$('.arch__item', root), n = items.length; let top = 0;
+  const lay = (t) => {
+    top = t;
     items.forEach((el, k) => {
-      const o = (k - top + n) % n;
-      const seed = (k * 37) % 11;
+      const o = (k - t + n) % n, seed = (k * 37) % 11;
       el.style.setProperty('--x', `${(seed - 5) * 1.6 + (o ? o * 1.2 : 0)}%`);
       el.style.setProperty('--y', `${o ? (seed % 4) * 3 + o * 2.2 : 0}%`);
       el.style.setProperty('--rot', `${o ? (seed - 5) * 1.5 : -1}deg`);
       el.style.zIndex = n - o; el.classList.toggle('is-top', o === 0);
+      if (o === 0) el.dataset.zoom = $('img', el).src; else delete el.dataset.zoom;
     });
-    const img = $('img', items[top]);
-    $('.arch__n', card).textContent = `[ ${String(top + 1).padStart(2, '0')} / ${String(n).padStart(2, '0')} ]`;
-    $('.arch__name', card).textContent = img.alt.replace(/^(Book|Sách), /, '');
-    $('.arch__info', card).textContent = T('Click another spread to bring it forward, or enlarge this one.', 'Bấm vào trang khác để đưa lên trên, hoặc phóng to trang này.');
-    $('.arch__open', card).dataset.zoom = img.src;
   };
-  items.forEach((el, k) => el.addEventListener('click', () => lay(k)));
-  $('.arch__open', card).addEventListener('click', () => {});
+  items.forEach((el, k) => el.addEventListener('click', (e) => { if (k !== top) { e.stopPropagation(); lay(k); } }));
   lay(0);
 }
 
@@ -298,25 +296,76 @@ function mech(root) {
   }));
 }
 
-/* ---------------- COST PER WEAR: price ÷ wears, the wheel turns with every wear */
+/* ---------------- COST PER WEAR: one shape = one wear; cost, lit shapes and bar all come from the same integer */
 function cpw(root) {
-  const f = $('form', root), price = f.price, wears = f.wears, range = f.wr, out = $('.cpw__out b', root), err = $('.cpw__err', root), disc = $('.cpw__disc', root);
-  const calc = () => {
-    const p = Number(price.value), w = Number(wears.value);
-    const bad = [];
-    price.setAttribute('aria-invalid', !(p >= 0) || price.value === ''); wears.setAttribute('aria-invalid', !(w > 0));
-    if (price.value === '' || !(p >= 0)) bad.push(T('Price cannot be negative or empty.', 'Giá không được để trống hoặc âm.'));
-    if (!(w > 0)) bad.push(T('Number of wears must be more than zero.', 'Số lần mặc phải lớn hơn 0.'));
+  const f = $('form', root), price = f.price, wears = f.wears, range = f.wr, viz = $('.cpw__viz', root);
+  const out = $('.cpw__out b', root), err = $('.cpw__err', root), grid = $('.cpw__grid', root);
+  const S = ['S01', 'S02', 'S03', 'S04', 'S05', 'S06'];
+  grid.innerHTML = Array.from({ length: 50 }, (_, i) => `<svg viewBox="0 0 100 100"><use href="#${S[i % 6]}"/></svg>`).join('');
+  const cells = [...grid.children], pres = $$('[data-w]', root);
+  let shown = 5, anim = 0;
+  const valid = () => {
+    const pv = price.value.trim(), wv = wears.value.trim(), p = Number(pv), w = Number(wv), bad = [];
+    const pOk = pv !== '' && Number.isFinite(p) && p >= 0, wOk = wv !== '' && Number.isInteger(w) && w >= 1 && w <= 200;
+    price.setAttribute('aria-invalid', !pOk); wears.setAttribute('aria-invalid', !wOk);
+    if (!pOk) bad.push(T('Enter a price of 0 or more.', 'Nhập giá từ 0 trở lên.'));
+    if (!wOk) bad.push(T('Enter a whole number of wears from 1 to 200.', 'Nhập số lần mặc là số nguyên từ 1 đến 200.'));
     err.hidden = !bad.length; err.textContent = bad.join(' ');
-    if (bad.length) { out.textContent = '—'; return; }
-    out.textContent = fmt(p / w);
-    disc.style.setProperty('--rot', `${Math.min(w, 400) * 7.2}deg`);
-    if (w <= 200) range.value = w;
+    return bad.length ? null : { p, w };
   };
-  [price, wears].forEach((x) => x.addEventListener('input', calc));
-  range.addEventListener('input', () => { wears.value = range.value; calc(); });
-  $$('[data-w]', root).forEach((b) => b.addEventListener('click', () => { price.value = 199000; wears.value = b.dataset.w; calc(); }));
-  calc();
+  const draw = (n, p) => {
+    shown = n; const g = n > 50 ? Math.ceil(n / 50) : 1, lit = Math.ceil(n / g);
+    cells.forEach((c, i) => c.setAttribute('class', i < lit ? (i === lit - 1 ? 'now' : 'on') : ''));
+    $('.cpw__key', root).textContent = g === 1 ? viz.dataset.legend : viz.dataset.legendG.replace('{g}', g);
+    $('.cpw__count', root).textContent = `${n} / ${n > 50 ? 200 : 50}`;
+    out.textContent = fmt(p / n);
+    $('.cpw__formula', root).textContent = `${fmt(p)} VND ÷ ${n} = ${fmt(p / n)} VND`;
+    $('.cpw__p1', root).textContent = `${fmt(p)} VND`;
+    $('.cpw__bn', root).textContent = viz.dataset.barn.replace('{n}', n);
+    $('.cpw__pct', root).textContent = `${(100 / n).toLocaleString(T('en-GB', 'vi-VN'), { maximumFractionDigits: 1 })}% · ${viz.dataset.share}`;
+    $('.cpw__bar--n', root).style.width = `${100 / n}%`;
+  };
+  const set = (smooth) => {
+    cancelAnimationFrame(anim); const v = valid();
+    if (!v) { out.textContent = '—'; $('.cpw__formula', root).textContent = ''; return; }
+    range.value = v.w; pres.forEach((b) => b.setAttribute('aria-pressed', +b.dataset.w === v.w));
+    if (!smooth || reduce) { draw(v.w, v.p); return; }
+    const from = shown, t0 = performance.now();
+    const tick = (t) => { const k = Math.min(1, (t - t0) / 550), e = 1 - (1 - k) ** 3; draw(Math.round(from + (v.w - from) * e), v.p); if (k < 1) anim = requestAnimationFrame(tick); };
+    anim = requestAnimationFrame(tick);
+  };
+  price.addEventListener('input', () => set(false));
+  wears.addEventListener('input', () => set(false));
+  range.addEventListener('input', () => { wears.value = range.value; set(false); });
+  pres.forEach((b) => b.addEventListener('click', () => { wears.value = b.dataset.w; set(true); }));
+  set(false);
+}
+
+/* ---------------- STORY TAG: live preview, reset, PNG; text stays in memory only */
+function storytag(root) {
+  const ta = $$('textarea', root), pv = $$('[data-pv]', root);
+  const upd = () => ta.forEach((t, i) => { pv[i].textContent = t.value; t.nextElementSibling.textContent = `${t.value.length}/120`; });
+  ta.forEach((t) => t.addEventListener('input', upd));
+  $('[data-act="reset"]', root).addEventListener('click', () => { ta.forEach((t) => { t.value = ''; }); upd(); ta[0].focus(); });
+  $('[data-act="print"]', root).addEventListener('click', () => { document.body.classList.add('print-tag'); print(); setTimeout(() => document.body.classList.remove('print-tag'), 500); });
+  $('[data-act="png"]', root).addEventListener('click', async () => {
+    await Promise.all(['64px "Seam Display"', '40px "Seam Script"'].map((f) => document.fonts.load(f).catch(() => {}))); await document.fonts.ready;
+    const W = 900, pad = 70, lab = $$('.tag2__pv-l span', root).map((x) => x.textContent);
+    const c = document.createElement('canvas'), x = c.getContext('2d');
+    const ff = getComputedStyle(document.body).fontFamily, body = `26px ${ff}`, head = `20px ${ff}`;
+    const wrap = (s, w) => { x.font = body; const out = []; let line = ''; for (const word of s.split(/\s+/)) { const tt = line ? line + ' ' + word : word; if (x.measureText(tt).width > w && line) { out.push(line); line = word; } else line = tt; } if (line) out.push(line); return out.length ? out : ['']; };
+    const blocks = ta.map((t, i) => ({ l: lab[i], lines: wrap(t.value, W - pad * 2) }));
+    const H = 260 + blocks.reduce((a, b) => a + 72 + b.lines.length * 36, 0) + 80;
+    c.width = W; c.height = H;
+    x.fillStyle = '#ffffff'; x.beginPath(); x.moveTo(W / 2, 0); x.lineTo(W, 110); x.lineTo(W, H); x.lineTo(0, H); x.lineTo(0, 110); x.closePath(); x.fill();
+    x.fillStyle = '#e7e8e9'; x.beginPath(); x.arc(W / 2, 70, 18, 0, 7); x.fill();
+    x.fillStyle = '#b22229'; x.font = '64px "Seam Display", sans-serif'; x.fillText('RE:WEAR', pad, 200); const rw = x.measureText('RE:WEAR').width; x.fillStyle = '#050708'; x.font = '44px "Seam Script", serif'; x.fillText('Story tag', pad + rw + 18, 198);
+    let y = 260;
+    blocks.forEach((b) => { x.fillStyle = '#b22229'; x.font = head; x.fillText(b.l.toUpperCase(), pad, y); y += 40; x.fillStyle = '#050708'; x.font = body; b.lines.forEach((ln) => { x.fillText(ln, pad, y); y += 36; }); x.strokeStyle = '#050708'; x.beginPath(); x.moveTo(pad, y - 14); x.lineTo(W - pad, y - 14); x.stroke(); y += 32; });
+    x.fillStyle = '#050708'; x.font = head; x.fillText('Behind the Seams', pad, H - 40);
+    const a = document.createElement('a'); a.download = 'story-tag.png'; a.href = c.toDataURL('image/png'); a.click();
+  });
+  upd();
 }
 
 /* ---------------- EXAMINE YOUR GARMENT */
@@ -339,6 +388,6 @@ let _c;
 function content() { return (_c ||= fetch('content.json').then((r) => r.json())); }
 
 const evidence = (el) => import('./evidence.js').then((m) => m.init(el));
-const MODULES = { hero, receipt, frame, trace, speed, loop, fortyeight, evidence, gallery, social, archive, chapters, mech, cpw, examine, scrap };
+const MODULES = { hero, receipt, frame, trace, speed, loop, fortyeight, evidence, gallery, social, archive, chapters, mech, cpw, storytag, examine, scrap };
 chrome();
 $$('[data-module]').forEach((el) => { try { MODULES[el.dataset.module]?.(el); } catch (e) { console.error(el.dataset.module, e); } });
