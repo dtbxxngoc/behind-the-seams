@@ -170,3 +170,47 @@ a.hd__tag:hover, a.hd__tag:focus-visible { background: var(--red); }
 @media (max-width: 900px) {
   .hero__ctrl { position: relative; top: auto; left: auto; bottom: auto; padding: 12px var(--pad) 20px; }
 }
+
+/* evidence: campaign fonts only, airy figure lines, no black rings */
+.evf__v { font: 400 clamp(32px, min(3.6vw, 6.4vh), 58px)/1.12 var(--f-display); letter-spacing: 0; white-space: normal; }
+.evf--main .evf__v { line-height: 1.04; }
+.evl__f dt { font: 400 clamp(30px, 2.8vw, 46px)/1.12 var(--f-display); }
+.evh__n, .evl__n { font-family: var(--f-serif, "Seam Serif"), serif; }
+.evn--q { font-family: var(--f-serif, "Seam Serif"), serif !important; line-height: 1.12 !important; }
+.evn--end span { font-family: var(--f-serif, "Seam Serif"), serif; line-height: 1.12; }
+:lang(vi) .evn--q, :lang(vi) .evn--end span { font-family: "Seam VN Body", system-ui, sans-serif !important; }
+.ev-ring, .ev-lens { stroke: none !important; }
+
+/* hero controls sit in the text column, below the actions */
+.hero__text { bottom: auto; }
+.hero__text .hero__ctrl { position: static; margin-top: 22px; }
+@media (max-width: 900px) { .hero__text .hero__ctrl { padding: 0; } }
+
+/* archive without the info card: click a spread to bring it forward, click again to enlarge */
+.arch__item.is-top { cursor: zoom-in; }
+
+/* Instagram mockup */
+.igm { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); padding: clamp(48px, 7vw, 96px) var(--pad); background: var(--studio, #e7e8e9); align-items: center; }
+.igm__h { font-size: clamp(40px, 4.6vw, 80px); display: flex; flex-direction: column; margin: 12px 0 18px; }
+.igm__t > p { max-width: 52ch; }
+.igm__link { display: flex; gap: 16px; align-items: center; margin-top: 26px; }
+.igm__qr { flex: 0 0 auto; width: 104px; background: #fff; padding: 8px; }
+.igm__code { width: 100%; height: auto; display: block; fill: var(--ink); }
+.igm__link b { font-weight: 400; font-family: var(--f-display); font-size: 22px; }
+.igm__n { font-size: 13px; line-height: 1.4; opacity: .75; }
+.igm__fig { margin: 0; }
+.igm__fig img { width: 100%; height: auto; display: block; }
+@media (max-width: 900px) { .igm { grid-template-columns: 1fr; } }
+.ev-arr { display: inline-block; position: relative; width: .62em; height: .07em; background: currentColor; vertical-align: .3em; margin: 0 .14em 0 .1em; }
+.ev-arr::after { content: ""; position: absolute; right: -.02em; top: 50%; width: .22em; height: .22em; border-top: .07em solid currentColor; border-right: .07em solid currentColor; transform: translateY(-50%) rotate(45deg); }
+.ev-cell { stroke: none !important; fill: #cfd1d3; }
+.ev-cell.on { stroke: none !important; }
+@media (min-width: 901px) and (max-height: 820px) {
+  .hero__h { font-size: clamp(44px, min(6vw, 9.5vh), 110px); }
+  .hero__copy p + p { margin-top: 6px; }
+  .hero__text .hero__ctrl { margin-top: 14px; }
+}
+@media (max-width: 900px) { .igm { grid-template-columns: minmax(0, 1fr); } }
+.igm__t, .igm__link > span:last-child { min-width: 0; }
+.igm__h, .igm__link b { overflow-wrap: anywhere; }
+@media (max-width: 480px) { .igm__h { font-size: clamp(30px, 9vw, 44px); } }

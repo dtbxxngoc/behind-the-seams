@@ -1,9 +1,21 @@
-# Behind the Seams · Bản review website cho buổi bảo vệ
+# Behind the Seams · Website cho buổi bảo vệ
+
+## Cập nhật 30/12/2026, 12:40 (đã đưa lên link chính)
+- Mockup Instagram đặt ở trang Poster & mạng xã hội (#instagram), kèm @behindtheseams và một mã giả không quét được. Ghi chú rõ: tài khoản chưa hoạt động, các con số trong ảnh chỉ là minh hoạ.
+- Áo trong các đồ hoạ số liệu dùng shape S05 trong bộ elements thay cho áo vẽ tay.
+- Số liệu và câu hỏi lớn trước đây dùng Georgia: số đổi sang DFVN, câu chữ đổi sang Redaction 50 (tiếng Việt dùng Be Vietnam Pro). Mũi tên → vẽ bằng CSS vì hai font này không có ký tự mũi tên.
+- Bỏ viền đen ở các hình tròn (hai vòng tròn giao nhau trên The Future, lưới chấm trên The Illusion).
+- Tăng khoảng cách dòng cho các con số lớn (56.2% → 2.5%, 2.5 million…).
+- Ảnh sách trên web dựng lại từ bản đọc mới nhất (BTS_BOOK_READING_PROOF_v2). Ảnh bìa đổi thành bìa đóng và mở (mô phỏng).
+- Bỏ thẻ "Covers / Click another spread… / Enlarge" ở chồng sách. Bấm một trang để đưa lên trên, bấm lần nữa để phóng to.
+- Bỏ dòng "Graduation project by…" ở footer.
+- Nút chuyển look ở hero chuyển xuống dưới hai nút hành động, không còn đè lên chữ.
+
 
 - **Nhánh:** `defence-review` (repo dtbxxngoc/behind-the-seams)
 - **Bản xem trước (Vercel):** https://behind-the-seams-git-defence-review-bao-ngoc1.vercel.app/
   - Phải đăng nhập Vercel bằng tài khoản của bạn mới mở được.
-- **Bản chính thức** (https://behind-the-seams-sigma.vercel.app/) **chưa bị thay đổi.** Nhánh `main` giữ nguyên.
+- **Bản chính thức:** https://behind-the-seams-sigma.vercel.app/ (đã gộp nhánh vào `main` ngày 30/12/2026).
 - **Môi trường kiểm tra:** Chromium 145 (Playwright), máy chủ local, ngày 30/12/2026.
   - Font Attribute Text lấy từ Typekit bị chặn trong môi trường này, nên chữ thân bài hiển thị bằng font dự phòng.
   - Font trên bản Vercel chưa được kiểm tra.

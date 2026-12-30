@@ -263,25 +263,19 @@ function social(root) {
 
 /* ---------------- ARCHIVE PILE: pick a spread up (V2 reference) */
 function archive(root) {
-  const items = $$('.arch__item', root), card = $('.arch__card', root), n = items.length;
-  const name = (img) => (img.alt || T('Spread', 'Trang đôi')).replace(/,? layout render/i, '');
-  const lay = (top) => {
+  const items = $$('.arch__item', root), n = items.length; let top = 0;
+  const lay = (t) => {
+    top = t;
     items.forEach((el, k) => {
-      const o = (k - top + n) % n;
-      const seed = (k * 37) % 11;
+      const o = (k - t + n) % n, seed = (k * 37) % 11;
       el.style.setProperty('--x', `${(seed - 5) * 1.6 + (o ? o * 1.2 : 0)}%`);
       el.style.setProperty('--y', `${o ? (seed % 4) * 3 + o * 2.2 : 0}%`);
       el.style.setProperty('--rot', `${o ? (seed - 5) * 1.5 : -1}deg`);
       el.style.zIndex = n - o; el.classList.toggle('is-top', o === 0);
+      if (o === 0) el.dataset.zoom = $('img', el).src; else delete el.dataset.zoom;
     });
-    const img = $('img', items[top]);
-    $('.arch__n', card).textContent = `[ ${String(top + 1).padStart(2, '0')} / ${String(n).padStart(2, '0')} ]`;
-    $('.arch__name', card).textContent = img.alt.replace(/^(Book|Sách), /, '');
-    $('.arch__info', card).textContent = T('Click another spread to bring it forward, or enlarge this one.', 'Bấm vào trang khác để đưa lên trên, hoặc phóng to trang này.');
-    $('.arch__open', card).dataset.zoom = img.src;
   };
-  items.forEach((el, k) => el.addEventListener('click', () => lay(k)));
-  $('.arch__open', card).addEventListener('click', () => {});
+  items.forEach((el, k) => el.addEventListener('click', (e) => { if (k !== top) { e.stopPropagation(); lay(k); } }));
   lay(0);
 }
 
