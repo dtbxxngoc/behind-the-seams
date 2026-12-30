@@ -214,3 +214,9 @@ a.hd__tag:hover, a.hd__tag:focus-visible { background: var(--red); }
 .igm__t, .igm__link > span:last-child { min-width: 0; }
 .igm__h, .igm__link b { overflow-wrap: anywhere; }
 @media (max-width: 480px) { .igm__h { font-size: clamp(30px, 9vw, 44px); } }
+.ev-track { display: none; }
+
+/* social ring: exact Instagram 4:5 frame, full-resolution posts, nothing cropped */
+.soc__ring { --cw: clamp(220px, 20vw, 300px); width: var(--cw); aspect-ratio: auto; height: calc((var(--cw) - 20px) * 1.25 + 74px); }
+.soc__art { flex: none; aspect-ratio: 4 / 5; padding: 0; display: block; background: #050708 !important; box-shadow: none; }
+.soc__art img { width: 100%; height: 100%; object-fit: cover; display: block; image-rendering: auto; }

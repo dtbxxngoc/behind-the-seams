@@ -222,7 +222,7 @@ async function gallery(root) {
     if (it && it.classList.contains('is-off')) { items.forEach((x) => x.classList.remove('is-off')); $$('.gal__filters button', root).forEach((x) => x.setAttribute('aria-pressed', x.dataset.f === 'all')); }
     const p = posters[cur];
     const im = $('.pv__art img', dlg); im.src = `${BASE}assets/posters/poster-${p.id}.webp`; im.alt = `${T('Poster', 'Poster')} ${p.id}: ${p.title}. ${p.subject}`;
-    $('.pv__no', dlg).textContent = `[ Poster ${p.id} / 16 ]`;
+    $('.pv__no', dlg).textContent = `[ Poster ${p.id} ]`;
     $('.pv__t', dlg).textContent = p.title;
     $('.pv__th', dlg).textContent = p.theme; $('.pv__su', dlg).textContent = p.subject;
     $('.pv__copy', dlg).textContent = p.copy; $('.pv__q', dlg).textContent = p.question;

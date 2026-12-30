@@ -127,8 +127,8 @@ export function init(root) {
         const r = clip(`ev-c2-${k}`, 'rect', { x: R.x + k * sw, y: R.y, width: sw, height: R.h });
         image(g.ph, 1, ib, 0, { 'clip-path': `url(#ev-c2-${k})` });
         const cxk = R.x + (k + .5) * sw;
-        const track = el('path', { d: `M${F[0]} ${F[1]}C${lerp(F[0], cxk, .4)} ${F[1] - Y(.12)} ${cxk} ${R.y - Y(.12)} ${cxk} ${R.y - Y(.015)}`, class: 'ev-guide' }, g.back);
-        const tp = pin(g.back, cxk, R.y - Y(.015), 2.5);
+        const track = el('path', { d: `M${F[0]} ${F[1]}C${lerp(F[0], cxk, .4)} ${F[1] - Y(.12)} ${cxk} ${R.y - Y(.12)} ${cxk} ${R.y - Y(.015)}`, class: 'ev-guide ev-track' }, g.back);
+        const tp = pin(g.back, cxk, R.y - Y(.015), 2.5); tp.classList.add('ev-track');
         strips.push({ r, cxk, track, tp, L: dash(track) });
       }
       const arcs = [];
